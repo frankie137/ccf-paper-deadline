@@ -293,7 +293,7 @@ function cleanCardComment(comment) {
 
 function renderConferenceCard(v, topicMap) {
   const effRank = getEffectiveRank(v);
-  const rankLabel = effRank === 'N' ? '领域专会' : `${effRank} 类`;
+  const rankLabel = effRank === 'N' ? '未收录' : `${effRank} 类`;
   const isStarred = state.stars.has(v.id);
   const personalNote = state.notes[v.id] || '';
   const cd = formatCountdown(v.deadline_utc);
@@ -387,7 +387,7 @@ function renderConferenceCard(v, topicMap) {
 
 function renderJournalCard(v, topicMap) {
   const effRank = getEffectiveRank(v);
-  const rankLabel = effRank === 'N' ? '领域推荐' : `${effRank} 类`;
+  const rankLabel = effRank === 'N' ? '未收录' : `${effRank} 类`;
   const isStarred = state.stars.has(v.id);
   const personalNote = state.notes[v.id] || '';
   const topicTags = (v.topics || [])
@@ -548,7 +548,7 @@ function openDetailModal(id) {
   const effRank = getEffectiveRank(v);
   document.getElementById('detail-title').textContent = `${v.title}${v.year ? ` ${v.year}` : ''}`;
   document.getElementById('detail-rank-badge').innerHTML = `<span class="rank-badge rank-${effRank}">${
-    effRank === 'N' ? '领域专会' : `${effRank} 类`
+    effRank === 'N' ? '未收录' : `${effRank} 类`
   }</span>`;
   document.getElementById('detail-full').textContent = v.full;
 

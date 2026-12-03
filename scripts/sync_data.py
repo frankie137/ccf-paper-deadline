@@ -491,6 +491,8 @@ def build_data() -> Dict[str, Any]:
 
     for item in ccfddl_confs:
         rec = process_conference(item, is_custom=False)
+        if rec["rank"]["combined"] == "N":
+            continue
         if rec["id"] not in seen_conf_ids:
             seen_conf_ids.add(rec["id"])
             conferences.append(rec)

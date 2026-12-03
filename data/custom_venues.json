@@ -62,13 +62,6 @@
       "thcpl": "N",
       "note": "CCF 第七版新增 C 类 · 全国人机语音通讯学术会议"
     },
-    "EUSIPCO": {
-      "topics": ["audio", "multimedia"],
-      "is_audio_core": true,
-      "ccf": "N",
-      "thcpl": "N",
-      "note": "欧洲信号处理大会（音频/声学活跃，CCF/清华未收录）"
-    },
     "ICLR": {
       "topics": ["audio", "multimodal", "ml", "ai"],
       "ccf": "A",
@@ -243,132 +236,7 @@
     "CHI": { "topics": ["audio", "hci", "multimodal"], "note": "人机交互双 A · 语音交互/听觉界面可投" },
     "UbiComp": { "topics": ["audio", "hci", "multimodal"], "note": "普适计算双 A · 声学感知/移动音频交互可投" }
   },
-  "extra_conferences": [
-    {
-      "id": "asru",
-      "title": "ASRU",
-      "description": "IEEE Automatic Speech Recognition and Understanding Workshop",
-      "sub": "CG",
-      "topics": ["audio", "nlp"],
-      "is_audio_core": true,
-      "rank": { "ccf": "C", "thcpl": "N", "core": "N" },
-      "dblp": "asru",
-      "note": "IEEE 语音识别与理解核心 Workshop（奇数年办，CCF 第七版 C 类）",
-      "confs": [
-        {
-          "year": 2027,
-          "id": "asru27",
-          "link": "https://signalprocessingsociety.org/events",
-          "timeline": [
-            { "deadline": "TBD", "comment": "奇数年举办，通常 6~7 月截稿" }
-          ],
-          "timezone": "AoE",
-          "date": "December 2027 (TBD)",
-          "place": "TBD"
-        }
-      ]
-    },
-    {
-      "id": "waspaa",
-      "title": "WASPAA",
-      "description": "IEEE Workshop on Applications of Signal Processing to Audio and Acoustics",
-      "sub": "CG",
-      "topics": ["audio", "multimedia"],
-      "is_audio_core": true,
-      "rank": { "ccf": "N", "thcpl": "N", "core": "N" },
-      "dblp": "waspaa",
-      "note": "声学/音频增强/空间音频国际顶会（奇数年办 · CCF/清华均未收录，注意考核口径）",
-      "confs": [
-        {
-          "year": 2027,
-          "id": "waspaa27",
-          "link": "https://waspaa.com/",
-          "timeline": [
-            {
-              "deadline": "2027-04-21 23:59:59",
-              "decision_deadline": "2027-07-02 23:59:59",
-              "comment": "Regular paper submission"
-            }
-          ],
-          "timezone": "AoE",
-          "date": "September 19-22, 2027",
-          "place": "Levi, Finland"
-        }
-      ]
-    },
-    {
-      "id": "ismir",
-      "title": "ISMIR",
-      "description": "International Society for Music Information Retrieval Conference",
-      "sub": "CG",
-      "topics": ["audio", "multimodal", "multimedia"],
-      "is_audio_core": true,
-      "rank": { "ccf": "N", "thcpl": "N", "core": "N" },
-      "dblp": "ismir",
-      "note": "音乐信息检索 / 音乐 AI 国际绝对顶会（CCF/清华均未收录，注意考核口径）",
-      "confs": [
-        {
-          "year": 2027,
-          "id": "ismir27",
-          "link": "https://ismir.net/",
-          "timeline": [
-            { "deadline": "TBD", "comment": "通常每年 4~5 月截稿" }
-          ],
-          "timezone": "AoE",
-          "date": "September 6-10, 2027",
-          "place": "London, United Kingdom"
-        }
-      ]
-    },
-    {
-      "id": "dcase",
-      "title": "DCASE",
-      "description": "Workshop on Detection and Classification of Acoustic Scenes and Events",
-      "sub": "CG",
-      "topics": ["audio", "ai"],
-      "is_audio_core": true,
-      "rank": { "ccf": "N", "thcpl": "N", "core": "N" },
-      "dblp": "dcase",
-      "note": "声学场景与声音事件检测顶会（CCF/清华均未收录，注意考核口径）",
-      "confs": [
-        {
-          "year": 2027,
-          "id": "dcase27",
-          "link": "https://dcase.community/",
-          "timeline": [
-            { "deadline": "TBD", "comment": "通常 6 月 Challenge、7 月 Workshop 论文截稿" }
-          ],
-          "timezone": "AoE",
-          "date": "Autumn 2027 (TBD)",
-          "place": "TBD"
-        }
-      ]
-    },
-    {
-      "id": "odyssey",
-      "title": "Odyssey",
-      "description": "The Speaker and Language Recognition Workshop",
-      "sub": "CG",
-      "topics": ["audio"],
-      "is_audio_core": true,
-      "rank": { "ccf": "N", "thcpl": "N", "core": "N" },
-      "dblp": "odyssey",
-      "note": "说话人识别与语种识别顶会（偶数年办 · CCF/清华均未收录）",
-      "confs": [
-        {
-          "year": 2028,
-          "id": "odyssey28",
-          "link": "https://www.odyssey2026.org/",
-          "timeline": [
-            { "deadline": "TBD", "comment": "偶数年举办，通常 1~2 月截稿" }
-          ],
-          "timezone": "AoE",
-          "date": "June 2028 (TBD)",
-          "place": "TBD"
-        }
-      ]
-    }
-  ],
+  "extra_conferences": [],
   "journal_overrides": {
     "TMM": {
       "topics": ["audio", "multimodal", "multimedia"],
@@ -528,36 +396,5 @@
     "NN": { "topics": ["ml", "audio"] },
     "NEUROCOMPUTING": { "topics": ["ml", "cv", "audio"] }
   },
-  "extra_journals": [
-    {
-      "id": "journal-ieee-spl",
-      "title": "IEEE SPL",
-      "full": "IEEE Signal Processing Letters",
-      "category": "CG",
-      "topics": ["audio", "multimedia", "cv"],
-      "is_audio_core": true,
-      "publisher": "IEEE",
-      "url": "https://signalprocessingsociety.org/publications-resources/ieee-signal-processing-letters",
-      "rank": { "ccf": "N", "thcpl": "N" },
-      "jif": "3.2",
-      "quartile": "Q2",
-      "cas": 2,
-      "note": "音频/语音短文快报（审稿极快，通常 1~2 个月出结果 · CCF/清华未收录，属中科院二区）"
-    },
-    {
-      "id": "journal-ieee-jstsp",
-      "title": "IEEE JSTSP",
-      "full": "IEEE Journal of Selected Topics in Signal Processing",
-      "category": "CG",
-      "topics": ["audio", "multimodal", "multimedia"],
-      "is_audio_core": true,
-      "publisher": "IEEE",
-      "url": "https://signalprocessingsociety.org/publications-resources/ieee-journal-selected-topics-signal-processing",
-      "rank": { "ccf": "N", "thcpl": "N" },
-      "jif": "8.7",
-      "quartile": "Q1",
-      "cas": 1,
-      "note": "信号处理特刊顶刊（常设语音/音乐/音频大模型专刊 · 中科院一区，CCF/清华未收录）"
-    }
-  ]
+  "extra_journals": []
 }
