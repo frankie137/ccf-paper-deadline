@@ -1,0 +1,3253 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CCF-THCPL Academic Deadlines//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:学术会议截稿 (CCF第七版∪清华2019)
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:conf-sc-dsn-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261203T105959Z
+DTEND:20261203T115959Z
+SUMMARY:[B] DSN 2027 截稿
+DESCRIPTION:International Conference on Dependable Systems and Networks\n
+ 综合评级: B (CCF第七版: B / 清华2019: B)\n会议日期: June 22-2
+ 5\, 2027\n地点: Berlin\, Germany\n官网: https://dsn2027-berlin.github.
+ io/
+LOCATION:Berlin\, Germany
+URL:https://dsn2027-berlin.github.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DSN 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DSN 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-eurovis-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261203T105959Z
+DTEND:20261203T115959Z
+SUMMARY:[B] EuroVis 2027 截稿
+DESCRIPTION:Eurographics Conference on Visualization\n综合评级: B (CCF
+ 第七版: B / 清华2019: B)\n轮次说明: Full papers\n会议日期: Ma
+ y 31-June 4\, 2027\n地点: Stuttgart\, Germany\n官网: https://eurovis27
+ .github.io/web/
+LOCATION:Stuttgart\, Germany
+URL:https://eurovis27.github.io/web/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EuroVis 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EuroVis 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ct-socg-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261203T105959Z
+DTEND:20261203T115959Z
+SUMMARY:[B] SOCG 2027 截稿
+DESCRIPTION:International Symposium on Computational Geometry\n综合评级
+ : B (CCF第七版: B / 清华2019: B)\n轮次说明: Submission registrati
+ on: November 25\, 2026\, 23:59 AoE\n会议日期: June 21-25\, 2027\n地
+ 点: Bengaluru\, India\n官网: https://cgweek27.computational-geometry.or
+ g/
+LOCATION:Bengaluru\, India
+URL:https://cgweek27.computational-geometry.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SOCG 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SOCG 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-sc-eurosp-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261203T105959Z
+DTEND:20261203T115959Z
+SUMMARY:[C] EuroS&P 2027 截稿
+DESCRIPTION:IEEE European Symposium on Security and Privacy\n综合评级: 
+ C (CCF第七版: C / 清华2019: N)\n会议日期: July 5 - 9\, 2027\n地
+ 点: Madrid\, Spain\n官网: https://eurosp2027.ieee-security.org/
+LOCATION:Madrid\, Spain
+URL:https://eurosp2027.ieee-security.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EuroS&P 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EuroS&P 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-cc-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261204T105959Z
+DTEND:20261204T115959Z
+SUMMARY:[B] CC 2027 截稿
+DESCRIPTION:International Conference on Compiler Construction\n综合评级
+ : B (CCF第七版: B / 清华2019: N)\n轮次说明: Optional abstract reg
+ istration: December 1\, 2026 (AoE)\n会议日期: March 20-21\, 2027\n地
+ 点: Salt Lake City\, Utah\, USA\n官网: https://conf.researchr.org/home/
+ CC-2027
+LOCATION:Salt Lake City\, Utah\, USA
+URL:https://conf.researchr.org/home/CC-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CC 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CC 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-nw-conext-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261205T105900Z
+DTEND:20261205T115900Z
+SUMMARY:[A] CoNEXT 2027 截稿
+DESCRIPTION:International Conference on Emerging Networking Experiments and
+  Technologies\n综合评级: A (CCF第七版: B / 清华2019: A)\n轮次
+ 说明: December Cycle\n会议日期: December 6-9\, 2027 (To be confirmed
+ )\n地点: Rio de Janeiro\, Brazil\n官网: https://conferences.sigcomm.or
+ g/co-next/2027/#!/home
+LOCATION:Rio de Janeiro\, Brazil
+URL:https://conferences.sigcomm.org/co-next/2027/#!/home
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CoNEXT 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CoNEXT 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-middleware-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261205T105900Z
+DTEND:20261205T115900Z
+SUMMARY:[B] Middleware 2027 截稿
+DESCRIPTION:International Middleware Conference\n综合评级: B (CCF第七
+ 版: B / 清华2019: B)\n轮次说明: Winter cycle\n会议日期: Decembe
+ r 13-17\, 2027\n地点: Kyoto\, Japan\n官网: https://middleware-conf.git
+ hub.io/2027/
+LOCATION:Kyoto\, Japan
+URL:https://middleware-conf.github.io/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Middleware 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Middleware 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-nw-mobisys-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261205T105959Z
+DTEND:20261205T115959Z
+SUMMARY:[A] MobiSys 2027 截稿
+DESCRIPTION:ACM International Conference on Mobile Systems\, Applications\,
+  and Services\n综合评级: A (CCF第七版: B / 清华2019: A)\n轮次
+ 说明: Acceptance is conditional on shepherding. March 6 is date-only\; c
+ lock and time zone are repository defaults.\n会议日期: June 21-25\, 20
+ 27\n地点: Ho Chi Minh City\, Vietnam\n官网: https://www.sigmobile.org/
+ mobisys/2027/
+LOCATION:Ho Chi Minh City\, Vietnam
+URL:https://www.sigmobile.org/mobisys/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MobiSys 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MobiSys 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-rss-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261205T105959Z
+DTEND:20261205T115959Z
+SUMMARY:[A] RSS 2027 截稿
+DESCRIPTION:Robotics Science and Systems\n综合评级: A (CCF第七版: N 
+ / 清华2019: A)\n轮次说明: Stage 1: initial 6-page extended abstract 
+ submission\n备注: 清华 2019 认定为 A 类（CCF 未收录）· 机
+ 器人顶会\n会议日期: July 6-11\, 2027\n地点: Athens\, Greece\n官
+ 网: https://roboticsconference.org/
+LOCATION:Athens\, Greece
+URL:https://roboticsconference.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RSS 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RSS 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-db-pakdd-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261205T105959Z
+DTEND:20261205T115959Z
+SUMMARY:[C] PAKDD 2027 截稿
+DESCRIPTION:Pacific-Asia Conference on Knowledge Discovery and Data Mining\
+ n综合评级: C (CCF第七版: C / 清华2019: N)\n会议日期: June 29-
+ July 2\, 2027\n地点: Wellington\, New Zealand\n官网: https://www.pakdd
+ 2027.org/
+LOCATION:Wellington\, New Zealand
+URL:https://www.pakdd2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PAKDD 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PAKDD 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-ics-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261208T105959Z
+DTEND:20261208T115959Z
+SUMMARY:[B] ICS 2027 截稿
+DESCRIPTION:ACM International Conference on Supercomputing\n综合评级: B
+  (CCF第七版: B / 清华2019: B)\n会议日期: June 5-8\, 2027\n地点:
+  Atlanta\, Georgia\, USA\n官网: https://klab-ai3.github.io/ics2027/
+LOCATION:Atlanta\, Georgia\, USA
+URL:https://klab-ai3.github.io/ics2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICS 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICS 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-sc-codaspy-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261208T105959Z
+DTEND:20261208T115959Z
+SUMMARY:[C] CODASPY 2027 截稿
+DESCRIPTION:ACM Conference on Data and Application Security and Privacy\n
+ 综合评级: C (CCF第七版: C / 清华2019: N)\n会议日期: June 14-1
+ 7\, 2027\n地点: Fort Collins\, Colorado\, USA\n官网: https://www.codas
+ py.org/2027/
+LOCATION:Fort Collins\, Colorado\, USA
+URL:https://www.codaspy.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CODASPY 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CODASPY 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-osdi-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261209T095959Z
+DTEND:20261209T105959Z
+SUMMARY:[A] OSDI 2027 截稿
+DESCRIPTION:USENIX Symposium on Operating Systems Design and Implementation
+ \n综合评级: A (CCF第七版: A / 清华2019: A)\n会议日期: July 7-
+ 9\, 2027\n地点: Baltimore\, MD\, USA\n官网: https://www.usenix.org/con
+ ference/osdi27
+LOCATION:Baltimore\, MD\, USA
+URL:https://www.usenix.org/conference/osdi27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OSDI 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OSDI 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-ccgrid-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261209T105959Z
+DTEND:20261209T115959Z
+SUMMARY:[B] CCGRID 2027 截稿
+DESCRIPTION:IEEE International Symposium on Cluster\, Cloud and Internet Co
+ mputing\n综合评级: B (CCF第七版: C / 清华2019: B)\n会议日期: 
+ May 24-27\, 2027\n地点: Dallas-Fort Worth\, Texas\, USA\n官网: https:/
+ /hpcclab.org/ccgrid27/
+LOCATION:Dallas-Fort Worth\, Texas\, USA
+URL:https://hpcclab.org/ccgrid27/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CCGRID 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CCGRID 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-db-pods-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261211T105959Z
+DTEND:20261211T115959Z
+SUMMARY:[A] PODS 2027 截稿
+DESCRIPTION:ACM Symposium on Principles of Database Systems\n综合评级: 
+ A (CCF第七版: B / 清华2019: A)\n轮次说明: Second Submission Cycle
+ \n会议日期: June 13-18\, 2027\n地点: Huntington Beach\, California\,
+  USA\n官网: https://2027.sigmod.org/
+LOCATION:Huntington Beach\, California\, USA
+URL:https://2027.sigmod.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PODS 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PODS 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-db-pods-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261204T105959Z
+DTEND:20261204T115959Z
+SUMMARY:[A] PODS 2027 摘要截止 (Abstract)
+DESCRIPTION:ACM Symposium on Principles of Database Systems\n综合评级: 
+ A (CCF第七版: B / 清华2019: A)\n轮次说明: Second Submission Cycle
+ \n会议日期: June 13-18\, 2027\n地点: Huntington Beach\, California\,
+  USA\n官网: https://2027.sigmod.org/
+URL:https://2027.sigmod.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PODS 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-aamas-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261212T105959Z
+DTEND:20261212T115959Z
+SUMMARY:[B] AAMAS 2027 截稿
+DESCRIPTION:International Conference on Autonomous Agents and Multiagent Sy
+ stems\n综合评级: B (CCF第七版: B / 清华2019: B)\n轮次说明: AA
+ AI fast track\; eligible AAAI-27 Main Technical Track resubmissions only\n
+ 会议日期: May 3-7\, 2027\n地点: Hanoi\, Vietnam\n官网: https://war
+ wick.ac.uk/fac/sci/dcs/aamas2027/
+LOCATION:Hanoi\, Vietnam
+URL:https://warwick.ac.uk/fac/sci/dcs/aamas2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AAMAS 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AAMAS 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-sc-asiaccs-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261212T105959Z
+DTEND:20261212T115959Z
+SUMMARY:[B] AsiaCCS 2027 截稿
+DESCRIPTION:Asia Conference on Computer and Communications Security\n综合
+ 评级: B (CCF第七版: C / 清华2019: B)\n轮次说明: 2nd round Deadl
+ ine\n会议日期: July 12-16\, 2027\n地点: Macau\, China\n官网: https
+ ://asiaccs2027.cityu.edu.mo/index.html
+LOCATION:Macau\, China
+URL:https://asiaccs2027.cityu.edu.mo/index.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AsiaCCS 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AsiaCCS 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-isca-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261214T105959Z
+DTEND:20261214T115959Z
+SUMMARY:[A] ISCA 2027 截稿
+DESCRIPTION:International Symposium on Computer Architecture\n综合评级:
+  A (CCF第七版: A / 清华2019: A)\n轮次说明: Industry Track\; rebut
+ tal period: February 15-26\, 2027\n会议日期: June 5-9\, 2027\n地点: 
+ Atlanta\, Georgia\, USA\n官网: https://iscaconf.org/isca2027/
+LOCATION:Atlanta\, Georgia\, USA
+URL:https://iscaconf.org/isca2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISCA 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISCA 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-isca-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261207T105959Z
+DTEND:20261207T115959Z
+SUMMARY:[A] ISCA 2027 摘要截止 (Abstract)
+DESCRIPTION:International Symposium on Computer Architecture\n综合评级:
+  A (CCF第七版: A / 清华2019: A)\n轮次说明: Industry Track\; rebut
+ tal period: February 15-26\, 2027\n会议日期: June 5-9\, 2027\n地点: 
+ Atlanta\, Georgia\, USA\n官网: https://iscaconf.org/isca2027/
+URL:https://iscaconf.org/isca2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISCA 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-icaps-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261215T105959Z
+DTEND:20261215T115959Z
+SUMMARY:[B] ICAPS 2027 截稿
+DESCRIPTION:International Conference on Automated Planning and Scheduling\n
+ 综合评级: B (CCF第七版: B / 清华2019: B)\n会议日期: June 30 -
+  July 2\, 2027\n地点: Columbia\, SC\, USA\n官网: https://icaps27.icaps
+ -conference.org/
+LOCATION:Columbia\, SC\, USA
+URL:https://icaps27.icaps-conference.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICAPS 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICAPS 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-icaps-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261208T105959Z
+DTEND:20261208T115959Z
+SUMMARY:[B] ICAPS 2027 摘要截止 (Abstract)
+DESCRIPTION:International Conference on Automated Planning and Scheduling\n
+ 综合评级: B (CCF第七版: B / 清华2019: B)\n会议日期: June 30 -
+  July 2\, 2027\n地点: Columbia\, SC\, USA\n官网: https://icaps27.icaps
+ -conference.org/
+URL:https://icaps27.icaps-conference.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICAPS 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-sc-sec-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261216T105959Z
+DTEND:20261216T115959Z
+SUMMARY:[B] SEC 2027 截稿
+DESCRIPTION:IFIP International Information Security Conference\n综合评
+ 级: B (CCF第七版: C / 清华2019: B)\n轮次说明: Full papers\n会
+ 议日期: June 14-16\, 2027\n地点: Linköping University\, Linköping\,
+  Sweden\n官网: https://ifipsec.org/
+LOCATION:Linköping University\, Linköping\, Sweden
+URL:https://ifipsec.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SEC 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SEC 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-ets-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261216T105959Z
+DTEND:20261216T115959Z
+SUMMARY:[C] ETS 2027 截稿
+DESCRIPTION:IEEE European Test Symposium\n综合评级: C (CCF第七版: C 
+ / 清华2019: N)\n轮次说明: Regular papers\; official CFP dates. Clock
+  23:59:59 and timezone AoE are repository defaults\, not published cutoff 
+ precision.\n会议日期: May 24-28\, 2027\n地点: London\, UK\n官网: h
+ ttps://www.ets2027.co.uk/
+LOCATION:London\, UK
+URL:https://www.ets2027.co.uk/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ETS 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ETS 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-ets-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261209T105959Z
+DTEND:20261209T115959Z
+SUMMARY:[C] ETS 2027 摘要截止 (Abstract)
+DESCRIPTION:IEEE European Test Symposium\n综合评级: C (CCF第七版: C 
+ / 清华2019: N)\n轮次说明: Regular papers\; official CFP dates. Clock
+  23:59:59 and timezone AoE are repository defaults\, not published cutoff 
+ precision.\n会议日期: May 24-28\, 2027\n地点: London\, UK\n官网: h
+ ttps://www.ets2027.co.uk/
+URL:https://www.ets2027.co.uk/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ETS 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-sc-icdf2c-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261216T105959Z
+DTEND:20261216T115959Z
+SUMMARY:[C] ICDF2C 2027 截稿
+DESCRIPTION:International Conference on Digital Forensics & Cyber Crime\n
+ 综合评级: C (CCF第七版: C / 清华2019: N)\n轮次说明: Full Pape
+ r Submission deadline\n会议日期: June 25-27\, 2027\n地点: New York\,
+  USA\n官网: https://icdf2c.eai-conferences.org/2027/
+LOCATION:New York\, USA
+URL:https://icdf2c.eai-conferences.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICDF2C 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICDF2C 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-db-eswc-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261218T105959Z
+DTEND:20261218T115959Z
+SUMMARY:[C] ESWC 2027 截稿
+DESCRIPTION:European Semantic Web Conference\n综合评级: C (CCF第七版
+ : C / 清华2019: N)\n轮次说明: Research track\; rebuttal period Janua
+ ry 26-29\, 2027\n会议日期: May 23-27\, 2027\n地点: Limassol\, Cyprus
+ \n官网: https://2027.eswc-conferences.org/
+LOCATION:Limassol\, Cyprus
+URL:https://2027.eswc-conferences.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ESWC 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ESWC 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-db-eswc-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261211T105959Z
+DTEND:20261211T115959Z
+SUMMARY:[C] ESWC 2027 摘要截止 (Abstract)
+DESCRIPTION:European Semantic Web Conference\n综合评级: C (CCF第七版
+ : C / 清华2019: N)\n轮次说明: Research track\; rebuttal period Janua
+ ry 26-29\, 2027\n会议日期: May 23-27\, 2027\n地点: Limassol\, Cyprus
+ \n官网: https://2027.eswc-conferences.org/
+URL:https://2027.eswc-conferences.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ESWC 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-ispass-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261219T105959Z
+DTEND:20261219T115959Z
+SUMMARY:[B] ISPASS 2027 截稿
+DESCRIPTION:International Symposium on Performance Analysis of Systems and 
+ Software\n综合评级: B (CCF第七版: C / 清华2019: B)\n会议日期:
+  May 9-11\, 2027\n地点: New York City\, USA\n官网: https://ispass.org/
+ 2027/
+LOCATION:New York City\, USA
+URL:https://ispass.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISPASS 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISPASS 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-ispass-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261212T105959Z
+DTEND:20261212T115959Z
+SUMMARY:[B] ISPASS 2027 摘要截止 (Abstract)
+DESCRIPTION:International Symposium on Performance Analysis of Systems and 
+ Software\n综合评级: B (CCF第七版: C / 清华2019: B)\n会议日期:
+  May 9-11\, 2027\n地点: New York City\, USA\n官网: https://ispass.org/
+ 2027/
+URL:https://ispass.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISPASS 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-gmp-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261222T105959Z
+DTEND:20261222T115959Z
+SUMMARY:[C] GMP 2027 截稿
+DESCRIPTION:International Conference on Geometric Modeling and Processing\n
+ 综合评级: C (CCF第七版: C / 清华2019: N)\n会议日期: June 21-2
+ 5\, 2027\n地点: Singapore\n官网: https://gmp-conference-2027.github.io
+ /gmp2027/
+LOCATION:Singapore
+URL:https://gmp-conference-2027.github.io/gmp2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GMP 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GMP 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-gmp-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261215T105959Z
+DTEND:20261215T115959Z
+SUMMARY:[C] GMP 2027 摘要截止 (Abstract)
+DESCRIPTION:International Conference on Geometric Modeling and Processing\n
+ 综合评级: C (CCF第七版: C / 清华2019: N)\n会议日期: June 21-2
+ 5\, 2027\n地点: Singapore\n官网: https://gmp-conference-2027.github.io
+ /gmp2027/
+URL:https://gmp-conference-2027.github.io/gmp2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GMP 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-nw-secon-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261223T105959Z
+DTEND:20261223T115959Z
+SUMMARY:[B] SECON 2027 截稿
+DESCRIPTION:IEEE International Conference on Sensing\, Communication\, and 
+ Networking\n综合评级: B (CCF第七版: B / 清华2019: B)\n会议日
+ 期: May 5-7\, 2027\n地点: Lisbon\, Portugal\n官网: https://secon2027.
+ ieee-secon.org/
+LOCATION:Lisbon\, Portugal
+URL:https://secon2027.ieee-secon.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SECON 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SECON 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-coling-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261224T105959Z
+DTEND:20261224T115959Z
+SUMMARY:[B] COLING 2027 截稿
+DESCRIPTION:International Conference on Computational Linguistics\n综合
+ 评级: B (CCF第七版: B / 清华2019: B)\n轮次说明: Commitment dead
+ line for long research papers reviewed by ARR\n备注: 计算语言学双 
+ B · 经 ARR 滚动审稿\n会议日期: May 9-14 (in-person) and 6-7 (vir
+ tual)\, 2027\n地点: Macau SAR\, China / Online\n官网: https://2027.col
+ ing-iccl.org/
+LOCATION:Macau SAR\, China / Online
+URL:https://2027.coling-iccl.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:COLING 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:COLING 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-naacl-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261224T105959Z
+DTEND:20261224T115959Z
+SUMMARY:[B] NAACL 2027 截稿
+DESCRIPTION:The Annual Conference of the North American Chapter of the Asso
+ ciation for Computational Linguistics\n综合评级: B (CCF第七版: B / 
+ 清华2019: B)\n轮次说明: NAACL commitment after ARR meta-reviews\; re
+ viewed papers only\n备注: ACL 北美分会双 B · 经 ARR 滚动审稿
+ （注意区分 Submission 与 Commit DDL）\n会议日期: June 1-5\, 202
+ 7\n地点: San Francisco\, California\, USA\n官网: https://2027.naacl.or
+ g/
+LOCATION:San Francisco\, California\, USA
+URL:https://2027.naacl.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NAACL 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NAACL 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-icme-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261231T105959Z
+DTEND:20261231T115959Z
+SUMMARY:[B] ICME 2027 截稿
+DESCRIPTION:The IEEE International Conference on Multimedia & Expo\n综合
+ 评级: B (CCF第七版: B / 清华2019: N)\n备注: IEEE 多媒体旗舰
+ ，收大量音频/语音/音视频论文\n会议日期: July 13-17\, 2027
+ \n地点: Xiamen\, China\n官网: https://2027.ieeeicme.org/
+LOCATION:Xiamen\, China
+URL:https://2027.ieeeicme.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICME 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICME 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-db-vldb-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270102T000000Z
+DTEND:20270102T010000Z
+SUMMARY:[A] VLDB 2027 截稿
+DESCRIPTION:International Conference on Very Large Data Bases\n综合评级
+ : A (CCF第七版: A / 清华2019: A)\n会议日期: August 23 - August 27
+ \, 2027\n地点: Athens\, Greece\n官网: https://www.vldb.org/2027/
+LOCATION:Athens\, Greece
+URL:https://www.vldb.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VLDB 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VLDB 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-db-vldb-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261226T000000Z
+DTEND:20261226T010000Z
+SUMMARY:[A] VLDB 2027 摘要截止 (Abstract)
+DESCRIPTION:International Conference on Very Large Data Bases\n综合评级
+ : A (CCF第七版: A / 清华2019: A)\n会议日期: August 23 - August 27
+ \, 2027\n地点: Athens\, Greece\n官网: https://www.vldb.org/2027/
+URL:https://www.vldb.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VLDB 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-acl-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270105T105959Z
+DTEND:20270105T115959Z
+SUMMARY:[A] ACL 2027 截稿
+DESCRIPTION:Annual Meeting of the Association for Computational Linguistics
+ \n综合评级: A (CCF第七版: A / 清华2019: A)\n轮次说明: ARR Sub
+ mission\n备注: NLP 双 A 顶会 · 经 ARR 滚动审稿，Speech LLM / 
+ 口语理解热门\n会议日期: August 20-22\, 2027\n地点: Kyoto\, Jap
+ an\n官网: https://2027.aclweb.org/
+LOCATION:Kyoto\, Japan
+URL:https://2027.aclweb.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACL 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACL 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ct-isit-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270111T105959Z
+DTEND:20270111T115959Z
+SUMMARY:[B] ISIT 2027 截稿
+DESCRIPTION:IEEE International Symposium on Information Theory\n综合评
+ 级: B (CCF第七版: N / 清华2019: B)\n会议日期: June 27 - July 2\,
+  2027\n地点: Sorrento\, Italy\n官网: https://2027.ieee-isit.org/
+LOCATION:Sorrento\, Italy
+URL:https://2027.ieee-isit.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISIT 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISIT 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-issta-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270112T105959Z
+DTEND:20270112T115959Z
+SUMMARY:[A] ISSTA 2027 截稿
+DESCRIPTION:ACM SIGSOFT International Symposium on Software Testing and Ana
+ lysis\n综合评级: A (CCF第七版: A / 清华2019: A)\n会议日期: Se
+ ptember 7-10\, 2027\n地点: Singapore\n官网: https://conf.researchr.org
+ /home/issta-2027
+LOCATION:Singapore
+URL:https://conf.researchr.org/home/issta-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISSTA 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISSTA 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-issta-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270109T105959Z
+DTEND:20270109T115959Z
+SUMMARY:[A] ISSTA 2027 摘要截止 (Abstract)
+DESCRIPTION:ACM SIGSOFT International Symposium on Software Testing and Ana
+ lysis\n综合评级: A (CCF第七版: A / 清华2019: A)\n会议日期: Se
+ ptember 7-10\, 2027\n地点: Singapore\n官网: https://conf.researchr.org
+ /home/issta-2027
+URL:https://conf.researchr.org/home/issta-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISSTA 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-sigmetrics-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270112T105959Z
+DTEND:20270112T115959Z
+SUMMARY:[A] SIGMETRICS 2027 截稿
+DESCRIPTION:ACM Special Interest Group on Measurement and Evaluation\n综
+ 合评级: A (CCF第七版: B / 清华2019: A)\n轮次说明: winter round
+ \n会议日期: June 7-10\, 2027\n地点: Atlanta\, Georgia\, USA\n官网:
+  https://www.sigmetrics.org/sigmetrics2027/
+LOCATION:Atlanta\, Georgia\, USA
+URL:https://www.sigmetrics.org/sigmetrics2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SIGMETRICS 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SIGMETRICS 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-sigmetrics-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270105T105959Z
+DTEND:20270105T115959Z
+SUMMARY:[A] SIGMETRICS 2027 摘要截止 (Abstract)
+DESCRIPTION:ACM Special Interest Group on Measurement and Evaluation\n综
+ 合评级: A (CCF第七版: B / 清华2019: A)\n轮次说明: winter round
+ \n会议日期: June 7-10\, 2027\n地点: Atlanta\, Georgia\, USA\n官网:
+  https://www.sigmetrics.org/sigmetrics2027/
+URL:https://www.sigmetrics.org/sigmetrics2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SIGMETRICS 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-ijcai-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270112T105959Z
+DTEND:20270112T115959Z
+SUMMARY:[B] IJCAI 2027 截稿
+DESCRIPTION:International Joint Conference on Artificial Intelligence\n综
+ 合评级: B (CCF第七版: B / 清华2019: B)\n轮次说明: Separate sat
+ ellite event: August 15-17\, 2027\, Hengqin\, China\n备注: 注意：CCF 
+ 第七版已由 A 降为 B 类（与清华 2019 一致）\n会议日期: A
+ ugust 7-13\, 2027\n地点: Kyoto\, Japan\n官网: https://2027.ijcai.org/
+LOCATION:Kyoto\, Japan
+URL:https://2027.ijcai.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IJCAI 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IJCAI 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-ijcai-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270105T105959Z
+DTEND:20270105T115959Z
+SUMMARY:[B] IJCAI 2027 摘要截止 (Abstract)
+DESCRIPTION:International Joint Conference on Artificial Intelligence\n综
+ 合评级: B (CCF第七版: B / 清华2019: B)\n轮次说明: Separate sat
+ ellite event: August 15-17\, 2027\, Hengqin\, China\n备注: 注意：CCF 
+ 第七版已由 A 降为 B 类（与清华 2019 一致）\n会议日期: A
+ ugust 7-13\, 2027\n地点: Kyoto\, Japan\n官网: https://2027.ijcai.org/
+URL:https://2027.ijcai.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IJCAI 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-nw-nossdav-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270112T105959Z
+DTEND:20270112T115959Z
+SUMMARY:[B] NOSSDAV 2027 截稿
+DESCRIPTION:International Workshop on Network and Operating System Support 
+ for Digital Audio and Video\n综合评级: B (CCF第七版: B / 清华2019
+ : B)\n会议日期: TBD\n地点: Ghent\, Belgium\n官网: https://nossdav.
+ org/
+LOCATION:Ghent\, Belgium
+URL:https://nossdav.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NOSSDAV 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NOSSDAV 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-icdcs-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270114T105959Z
+DTEND:20270114T115959Z
+SUMMARY:[B] ICDCS 2027 截稿
+DESCRIPTION:IEEE International Conference on Distributed Computing Systems\
+ n综合评级: B (CCF第七版: B / 清华2019: B)\n会议日期: July 5-8
+ \, 2027\n地点: Melbourne\, Australia\n官网: https://icdcs2027.icdcs.or
+ g/
+LOCATION:Melbourne\, Australia
+URL:https://icdcs2027.icdcs.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICDCS 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICDCS 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-icdcs-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270107T105959Z
+DTEND:20270107T115959Z
+SUMMARY:[B] ICDCS 2027 摘要截止 (Abstract)
+DESCRIPTION:IEEE International Conference on Distributed Computing Systems\
+ n综合评级: B (CCF第七版: B / 清华2019: B)\n会议日期: July 5-8
+ \, 2027\n地点: Melbourne\, Australia\n官网: https://icdcs2027.icdcs.or
+ g/
+URL:https://icdcs2027.icdcs.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICDCS 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-mx-ismb-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270115T105900Z
+DTEND:20270115T115900Z
+SUMMARY:[A] ISMB 2027 截稿
+DESCRIPTION:International Conference on Intelligent Systems for Molecular B
+ iology\n综合评级: A (CCF第七版: B / 清华2019: A)\n轮次说明: P
+ roceedings\; conditional acceptance: March 2\, 2027\; revised papers due: 
+ March 18\, 2027\, 23:59 AoE\; no extensions to submission or revision dead
+ lines\n会议日期: July 18-22\, 2027\n地点: Copenhagen\, Denmark\n官
+ 网: https://www.iscb.org/ismbeccb2027/
+LOCATION:Copenhagen\, Denmark
+URL:https://www.iscb.org/ismbeccb2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISMB 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISMB 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-sc-ches-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270116T105959Z
+DTEND:20270116T115959Z
+SUMMARY:[A] CHES 2027 截稿
+DESCRIPTION:International Conference on Cryptographic Hardware and Embedded
+  Systems\n综合评级: A (CCF第七版: B / 清华2019: A)\n轮次说明:
+  Schedule for TCHES Volume 2027/3\n会议日期: September 6 - 9\, 2027\n
+ 地点: Cancún\, Mexico\n官网: https://ches.iacr.org/2027/
+LOCATION:Cancún\, Mexico
+URL:https://ches.iacr.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CHES 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CHES 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-hi-icwsm-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270116T105959Z
+DTEND:20270116T115959Z
+SUMMARY:[B] ICWSM 2027 截稿
+DESCRIPTION:The International AAAI Conference on Web and Social Media\n综
+ 合评级: B (CCF第七版: B / 清华2019: N)\n轮次说明: 3rd Full-pap
+ er Deadline\n会议日期: TBD\n地点: Edinburgh\, Scotland\n官网: http
+ s://www.icwsm.org/2027/
+LOCATION:Edinburgh\, Scotland
+URL:https://www.icwsm.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICWSM 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICWSM 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-fccm-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270118T105959Z
+DTEND:20270118T115959Z
+SUMMARY:[C] FCCM 2027 截稿
+DESCRIPTION:IEEE Symposium on Field-Programmable Custom Computing Machines\
+ n综合评级: C (CCF第七版: C / 清华2019: N)\n会议日期: May 10-1
+ 1\, 2027\n地点: Provo\, Utah\, USA\n官网: https://www.fccm.org/
+LOCATION:Provo\, Utah\, USA
+URL:https://www.fccm.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FCCM 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FCCM 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-fccm-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270111T105959Z
+DTEND:20270111T115959Z
+SUMMARY:[C] FCCM 2027 摘要截止 (Abstract)
+DESCRIPTION:IEEE Symposium on Field-Programmable Custom Computing Machines\
+ n综合评级: C (CCF第七版: C / 清华2019: N)\n会议日期: May 10-1
+ 1\, 2027\n地点: Provo\, Utah\, USA\n官网: https://www.fccm.org/
+URL:https://www.fccm.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FCCM 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-hi-dis-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270119T105959Z
+DTEND:20270119T115959Z
+SUMMARY:[B] DIS 2027 截稿
+DESCRIPTION:ACM Conference on Designing Interactive Systems\n综合评级: 
+ B (CCF第七版: C / 清华2019: B)\n会议日期: June 28 - July 2\, 2027
+ \n地点: Stockholm\, Sweden\n官网: https://dis.acm.org/2027/
+LOCATION:Stockholm\, Sweden
+URL:https://dis.acm.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DIS 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DIS 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-hi-dis-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270112T105959Z
+DTEND:20270112T115959Z
+SUMMARY:[B] DIS 2027 摘要截止 (Abstract)
+DESCRIPTION:ACM Conference on Designing Interactive Systems\n综合评级: 
+ B (CCF第七版: C / 清华2019: B)\n会议日期: June 28 - July 2\, 2027
+ \n地点: Stockholm\, Sweden\n官网: https://dis.acm.org/2027/
+URL:https://dis.acm.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DIS 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-hpdc-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270119T105959Z
+DTEND:20270119T115959Z
+SUMMARY:[B] HPDC 2027 截稿
+DESCRIPTION:ACM Symposium on High-Performance Parallel and Distributed Comp
+ uting\n综合评级: B (CCF第七版: B / 清华2019: B)\n会议日期: Ju
+ ne 7-9\, 2027\n地点: Atlanta\, GA\, USA\n官网: https://hpdc.sci.utah.e
+ du/2027/
+LOCATION:Atlanta\, GA\, USA
+URL:https://hpdc.sci.utah.edu/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:HPDC 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:HPDC 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-hpdc-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270112T105959Z
+DTEND:20270112T115959Z
+SUMMARY:[B] HPDC 2027 摘要截止 (Abstract)
+DESCRIPTION:ACM Symposium on High-Performance Parallel and Distributed Comp
+ uting\n综合评级: B (CCF第七版: B / 清华2019: B)\n会议日期: Ju
+ ne 7-9\, 2027\n地点: Atlanta\, GA\, USA\n官网: https://hpdc.sci.utah.e
+ du/2027/
+URL:https://hpdc.sci.utah.edu/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:HPDC 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-sigopsatc-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270120T105959Z
+DTEND:20270120T115959Z
+SUMMARY:[A] SIGOPS ATC 2027 截稿
+DESCRIPTION:ACM SIGOPS Annual Technical Conference\n综合评级: A (CCF第
+ 七版: A / 清华2019: A)\n会议日期: June 28-July 1\, 2027\n地点: R
+ ennes\, France\n官网: https://atc.sigops.org/2027/
+LOCATION:Rennes\, France
+URL:https://atc.sigops.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SIGOPS ATC 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SIGOPS ATC 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ct-cav-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270121T105959Z
+DTEND:20270121T115959Z
+SUMMARY:[A] CAV 2027 截稿
+DESCRIPTION:International Conference on Computer-Aided Verification\n综合
+ 评级: A (CCF第七版: A / 清华2019: A)\n会议日期: July 21-23\, 20
+ 27\n地点: KIT\, Amsterdam\, The Netherlands\n官网: https://conferences
+ .i-cav.org/2027/
+LOCATION:KIT\, Amsterdam\, The Netherlands
+URL:https://conferences.i-cav.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CAV 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CAV 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ct-lics-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270122T105959Z
+DTEND:20270122T115959Z
+SUMMARY:[A] LICS 2027 截稿
+DESCRIPTION:IEEE Symposium on Logic in Computer Science\n综合评级: A (C
+ CF第七版: A / 清华2019: A)\n会议日期: June 21-24\, 2027\n地点: 
+ Montréal\, Canada\n官网: https://lics.siglog.org/lics27/
+LOCATION:Montréal\, Canada
+URL:https://lics.siglog.org/lics27/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LICS 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LICS 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ct-lics-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270115T105959Z
+DTEND:20270115T115959Z
+SUMMARY:[A] LICS 2027 摘要截止 (Abstract)
+DESCRIPTION:IEEE Symposium on Logic in Computer Science\n综合评级: A (C
+ CF第七版: A / 清华2019: A)\n会议日期: June 21-24\, 2027\n地点: 
+ Montréal\, Canada\n官网: https://lics.siglog.org/lics27/
+URL:https://lics.siglog.org/lics27/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LICS 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-db-sigir-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270122T105959Z
+DTEND:20270122T115959Z
+SUMMARY:[A] SIGIR 2027 截稿
+DESCRIPTION:International Conference on Research on Development in Informat
+ ion Retrieval\n综合评级: A (CCF第七版: A / 清华2019: A)\n备注: 
+ 信息检索双 A · 音频/多模态检索与推荐友好\n会议日期: 
+ July 20-22\, 2027\n地点: San Jose\, California\, USA\n官网: https://si
+ gir2027.org/
+LOCATION:San Jose\, California\, USA
+URL:https://sigir2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SIGIR 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SIGIR 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-db-sigir-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270115T105959Z
+DTEND:20270115T115959Z
+SUMMARY:[A] SIGIR 2027 摘要截止 (Abstract)
+DESCRIPTION:International Conference on Research on Development in Informat
+ ion Retrieval\n综合评级: A (CCF第七版: A / 清华2019: A)\n备注: 
+ 信息检索双 A · 音频/多模态检索与推荐友好\n会议日期: 
+ July 20-22\, 2027\n地点: San Jose\, California\, USA\n官网: https://si
+ gir2027.org/
+URL:https://sigir2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SIGIR 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-sc-acns-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270122T105959Z
+DTEND:20270122T115959Z
+SUMMARY:[B] ACNS 2027 截稿
+DESCRIPTION:Applied Cryptography and Network Security\n综合评级: B (CCF
+ 第七版: C / 清华2019: B)\n轮次说明: Cycle 2 Submission deadline\n
+ 会议日期: June 28 - July 1\, 2027\n地点: Royal Holloway\, Egham\, UK
+ \n官网: https://acns2027.isg.rhul.ac.uk/
+LOCATION:Royal Holloway\, Egham\, UK
+URL:https://acns2027.isg.rhul.ac.uk/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACNS 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACNS 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-icml-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270123T105959Z
+DTEND:20270123T115959Z
+SUMMARY:[A] ICML 2027 截稿
+DESCRIPTION:International Conference on Machine Learning\n综合评级: A (
+ CCF第七版: A / 清华2019: A)\n备注: 机器学习双 A 顶会 · 扩
+ 散/流匹配音频生成与大模型方法友好\n会议日期: August 2-
+ 4\, 2027\n地点: Riocentro\, Rio de Janeiro\, Brazil\n官网: https://icm
+ l.cc/Conferences/2027
+LOCATION:Riocentro\, Rio de Janeiro\, Brazil
+URL:https://icml.cc/Conferences/2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICML 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICML 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-icml-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270115T105959Z
+DTEND:20270115T115959Z
+SUMMARY:[A] ICML 2027 摘要截止 (Abstract)
+DESCRIPTION:International Conference on Machine Learning\n综合评级: A (
+ CCF第七版: A / 清华2019: A)\n备注: 机器学习双 A 顶会 · 扩
+ 散/流匹配音频生成与大模型方法友好\n会议日期: August 2-
+ 4\, 2027\n地点: Riocentro\, Rio de Janeiro\, Brazil\n官网: https://icm
+ l.cc/Conferences/2027
+URL:https://icml.cc/Conferences/2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICML 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-ease-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270123T105959Z
+DTEND:20270123T115959Z
+SUMMARY:[B] EASE 2027 截稿
+DESCRIPTION:International Conference on Evaluation and Assessment in Softwa
+ re Engineering\n综合评级: B (CCF第七版: C / 清华2019: B)\n轮次
+ 说明: Research Papers\n会议日期: June 15 - 18\, 2027\n地点: Hanoi\
+ , Vietnam\n官网: https://conf.researchr.org/home/ease-2027
+LOCATION:Hanoi\, Vietnam
+URL:https://conf.researchr.org/home/ease-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EASE 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EASE 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-ease-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270116T105959Z
+DTEND:20270116T115959Z
+SUMMARY:[B] EASE 2027 摘要截止 (Abstract)
+DESCRIPTION:International Conference on Evaluation and Assessment in Softwa
+ re Engineering\n综合评级: B (CCF第七版: C / 清华2019: B)\n轮次
+ 说明: Research Papers\n会议日期: June 15 - 18\, 2027\n地点: Hanoi\
+ , Vietnam\n官网: https://conf.researchr.org/home/ease-2027
+URL:https://conf.researchr.org/home/ease-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EASE 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-nw-networking-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270123T105959Z
+DTEND:20270123T115959Z
+SUMMARY:[B] Networking 2027 截稿
+DESCRIPTION:IFIP International Conference on Networking\n综合评级: B (C
+ CF第七版: C / 清华2019: B)\n会议日期: June 13-16\, 2027\n地点: 
+ Dublin\, Ireland\n官网: https://networking.ifip.org/2027/
+LOCATION:Dublin\, Ireland
+URL:https://networking.ifip.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Networking 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Networking 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-nw-networking-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270116T105959Z
+DTEND:20270116T115959Z
+SUMMARY:[B] Networking 2027 摘要截止 (Abstract)
+DESCRIPTION:IFIP International Conference on Networking\n综合评级: B (C
+ CF第七版: C / 清华2019: B)\n会议日期: June 13-16\, 2027\n地点: 
+ Dublin\, Ireland\n官网: https://networking.ifip.org/2027/
+URL:https://networking.ifip.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Networking 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-gecco-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270126T105959Z
+DTEND:20270126T115959Z
+SUMMARY:[B] GECCO 2027 截稿
+DESCRIPTION:Genetic and Evolutionary Computation Conference\n综合评级: 
+ B (CCF第七版: C / 清华2019: B)\n会议日期: July 12-16\, 2027\n地
+ 点: Kraków\, Poland\n官网: https://gecco-2027.sigevo.org/HomePage
+LOCATION:Kraków\, Poland
+URL:https://gecco-2027.sigevo.org/HomePage
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GECCO 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GECCO 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-gecco-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270119T105959Z
+DTEND:20270119T115959Z
+SUMMARY:[B] GECCO 2027 摘要截止 (Abstract)
+DESCRIPTION:Genetic and Evolutionary Computation Conference\n综合评级: 
+ B (CCF第七版: C / 清华2019: B)\n会议日期: July 12-16\, 2027\n地
+ 点: Kraków\, Poland\n官网: https://gecco-2027.sigevo.org/HomePage
+URL:https://gecco-2027.sigevo.org/HomePage
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GECCO 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-cf-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270126T105959Z
+DTEND:20270126T115959Z
+SUMMARY:[C] CF 2027 截稿
+DESCRIPTION:ACM International Conference on Computing Frontiers\n综合评
+ 级: C (CCF第七版: C / 清华2019: N)\n会议日期: May 25-27\, 2027\n
+ 地点: Trento\, Italy\n官网: https://www.computingfrontiers.org/2027/
+LOCATION:Trento\, Italy
+URL:https://www.computingfrontiers.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CF 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CF 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-cf-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270119T105959Z
+DTEND:20270119T115959Z
+SUMMARY:[C] CF 2027 摘要截止 (Abstract)
+DESCRIPTION:ACM International Conference on Computing Frontiers\n综合评
+ 级: C (CCF第七版: C / 清华2019: N)\n会议日期: May 25-27\, 2027\n
+ 地点: Trento\, Italy\n官网: https://www.computingfrontiers.org/2027/
+URL:https://www.computingfrontiers.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CF 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-hi-idc-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270126T105959Z
+DTEND:20270126T115959Z
+SUMMARY:[C] IDC 2027 截稿
+DESCRIPTION:ACM Interaction Design and Children Conference\n综合评级: C
+  (CCF第七版: C / 清华2019: N)\n轮次说明: Full and Short Papers\; 
+ abstract deadline includes author information\n会议日期: June 21-24\, 
+ 2027\n地点: Seattle\, Washington\, USA\n官网: https://idc.acm.org/2027
+ /
+LOCATION:Seattle\, Washington\, USA
+URL:https://idc.acm.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IDC 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IDC 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-hi-idc-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270119T105959Z
+DTEND:20270119T115959Z
+SUMMARY:[C] IDC 2027 摘要截止 (Abstract)
+DESCRIPTION:ACM Interaction Design and Children Conference\n综合评级: C
+  (CCF第七版: C / 清华2019: N)\n轮次说明: Full and Short Papers\; 
+ abstract deadline includes author information\n会议日期: June 21-24\, 
+ 2027\n地点: Seattle\, Washington\, USA\n官网: https://idc.acm.org/2027
+ /
+URL:https://idc.acm.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IDC 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-db-mdm-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270126T105959Z
+DTEND:20270126T115959Z
+SUMMARY:[C] MDM 2027 截稿
+DESCRIPTION:IEEE International Conference on Mobile Data Management\n综合
+ 评级: C (CCF第七版: C / 清华2019: N)\n会议日期: June 28 - July 
+ 1\, 2027\n地点: Hamilton\, New Zealand\n官网: https://mdm2027.github.i
+ o/index.html
+LOCATION:Hamilton\, New Zealand
+URL:https://mdm2027.github.io/index.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MDM 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MDM 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-sc-usenixsecurity-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270127T105959Z
+DTEND:20270127T115959Z
+SUMMARY:[A] USENIX Security 2027 截稿
+DESCRIPTION:USENIX Security Symposium\n综合评级: A (CCF第七版: A / 
+ 清华2019: A)\n轮次说明: Cycle 2 Deadline\n会议日期: August 11-13
+ \, 2027\n地点: Denver\, CO\, USA\n官网: https://www.usenix.org/confere
+ nce/usenixsecurity27
+LOCATION:Denver\, CO\, USA
+URL:https://www.usenix.org/conference/usenixsecurity27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USENIX Security 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USENIX Security 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-sc-usenixsecurity-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270120T105959Z
+DTEND:20270120T115959Z
+SUMMARY:[A] USENIX Security 2027 摘要截止 (Abstract)
+DESCRIPTION:USENIX Security Symposium\n综合评级: A (CCF第七版: A / 
+ 清华2019: A)\n轮次说明: Cycle 2 Deadline\n会议日期: August 11-13
+ \, 2027\n地点: Denver\, CO\, USA\n官网: https://www.usenix.org/confere
+ nce/usenixsecurity27
+URL:https://www.usenix.org/conference/usenixsecurity27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:USENIX Security 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-acmsiggraph-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270128T210000Z
+DTEND:20270128T220000Z
+SUMMARY:[A] ACM SIGGRAPH 2027 截稿
+DESCRIPTION:ACM SIGGRAPH Annual Conference\n综合评级: A (CCF第七版: 
+ A / 清华2019: A)\n轮次说明: Submissions form & conflicts / paper dea
+ dline (upload deadline Jan 29)\n备注: 图形学双 A 顶会 · 含空间
+ 音频/声场渲染方向\n会议日期: August 8 - 12\, 2027\n地点: Ana
+ heim\, California\n官网: https://s2027.siggraph.org/
+LOCATION:Anaheim\, California
+URL:https://s2027.siggraph.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACM SIGGRAPH 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACM SIGGRAPH 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-acmsiggraph-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270121T210000Z
+DTEND:20270121T220000Z
+SUMMARY:[A] ACM SIGGRAPH 2027 摘要截止 (Abstract)
+DESCRIPTION:ACM SIGGRAPH Annual Conference\n综合评级: A (CCF第七版: 
+ A / 清华2019: A)\n轮次说明: Submissions form & conflicts / paper dea
+ dline (upload deadline Jan 29)\n备注: 图形学双 A 顶会 · 含空间
+ 音频/声场渲染方向\n会议日期: August 8 - 12\, 2027\n地点: Ana
+ heim\, California\n官网: https://s2027.siggraph.org/
+URL:https://s2027.siggraph.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACM SIGGRAPH 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-sc-csfw-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270129T105959Z
+DTEND:20270129T115959Z
+SUMMARY:[B] CSFW 2027 截稿
+DESCRIPTION:IEEE Computer Security Foundations Symposium\n综合评级: B (
+ CCF第七版: B / 清华2019: B)\n轮次说明: Winter\n会议日期: Sept
+ ember 13-17\, 2027\n地点: Tokyo\, Japan\n官网: https://www.ieee-securi
+ ty.org/TC/CSF2027/
+LOCATION:Tokyo\, Japan
+URL:https://www.ieee-security.org/TC/CSF2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CSFW 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CSFW 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-colt-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270130T105959Z
+DTEND:20270130T115959Z
+SUMMARY:[A] COLT 2027 截稿
+DESCRIPTION:Annual Conference on Learning Theory\n综合评级: A (CCF第
+ 七版: B / 清华2019: A)\n轮次说明: Expected rebuttal March 29 - Apr
+ il 2\; author notification on or before May 3.\n备注: 清华 2019 认定
+ 为 A 类（CCF B）· 学习理论顶会\n会议日期: June 28 - July 2\
+ , 2027\n地点: Tokyo\, Japan\n官网: https://learningtheory.org/colt2027
+ /
+LOCATION:Tokyo\, Japan
+URL:https://learningtheory.org/colt2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:COLT 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:COLT 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-spaa-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270130T105959Z
+DTEND:20270130T115959Z
+SUMMARY:[B] SPAA 2027 截稿
+DESCRIPTION:ACM Symposium on Parallelism in Algorithms and Architectures\n
+ 综合评级: B (CCF第七版: B / 清华2019: B)\n轮次说明: Cycle 2\n
+ 会议日期: June 5 - June 11\, 2027\n地点: Atlanta\, GA\, USA\n官网:
+  https://spaa.acm.org/
+LOCATION:Atlanta\, GA\, USA
+URL:https://spaa.acm.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SPAA 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SPAA 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-spaa-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270123T105959Z
+DTEND:20270123T115959Z
+SUMMARY:[B] SPAA 2027 摘要截止 (Abstract)
+DESCRIPTION:ACM Symposium on Parallelism in Algorithms and Architectures\n
+ 综合评级: B (CCF第七版: B / 清华2019: B)\n轮次说明: Cycle 2\n
+ 会议日期: June 5 - June 11\, 2027\n地点: Atlanta\, GA\, USA\n官网:
+  https://spaa.acm.org/
+URL:https://spaa.acm.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SPAA 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-icmr-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270201T105959Z
+DTEND:20270201T115959Z
+SUMMARY:[B] ICMR 2027 截稿
+DESCRIPTION:ACM SIGMM International Conference on Multimedia Retrieval\n综
+ 合评级: B (CCF第七版: B / 清华2019: B)\n备注: 多媒体与跨模
+ 态检索双 B 会议\n会议日期: June 7-10\, 2027\n地点: Singapore\n
+ 官网: https://www.icmr2027.org/
+LOCATION:Singapore
+URL:https://www.icmr2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICMR 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICMR 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-ijcnn-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270201T105959Z
+DTEND:20270201T115959Z
+SUMMARY:[B] IJCNN 2027 截稿
+DESCRIPTION:International Joint Conference on Neural Networks\n综合评级
+ : B (CCF第七版: C / 清华2019: B)\n会议日期: June 14 - 18\, 2027\n
+ 地点: Cape Town\, South Africa\n官网: https://ijcnn.org/2027
+LOCATION:Cape Town\, South Africa
+URL:https://ijcnn.org/2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IJCNN 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IJCNN 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-sc-blocksys-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270201T105959Z
+DTEND:20270201T115959Z
+SUMMARY:[C] BlockSys 2027 截稿
+DESCRIPTION:International Conference on Blockchain\, Artificial Intelligenc
+ e\, and Trustworthy Systems\n综合评级: C (CCF第七版: C / 清华2019
+ : N)\n轮次说明: Round 2 Submission Deadline\n会议日期: April 9-11\
+ , 2027\n地点: Foshan\, China\n官网: https://blocksys.info/2027/
+LOCATION:Foshan\, China
+URL:https://blocksys.info/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:BlockSys 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:BlockSys 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-compsac-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270201T105959Z
+DTEND:20270201T115959Z
+SUMMARY:[C] COMPSAC 2027 截稿
+DESCRIPTION:International Computer Software and Applications Conference\n
+ 综合评级: C (CCF第七版: C / 清华2019: N)\n会议日期: July 13-1
+ 6\, 2027\n地点: Tokyo\, Japan\n官网: https://ieeecompsac.computer.org/
+ 2027/
+LOCATION:Tokyo\, Japan
+URL:https://ieeecompsac.computer.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:COMPSAC 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:COMPSAC 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-hotos-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270202T105959Z
+DTEND:20270202T115959Z
+SUMMARY:[B] HotOS 2027 截稿
+DESCRIPTION:USENIX Workshop on Hot Topics in Operating Systems\n综合评
+ 级: B (CCF第七版: B / 清华2019: B)\n会议日期: May 24-26\, 2027\n
+ 地点: Burghausen\, Bavaria\, Germany\n官网: https://sigops.org/s/confe
+ rences/hotos/2027/
+LOCATION:Burghausen\, Bavaria\, Germany
+URL:https://sigops.org/s/conferences/hotos/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:HotOS 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:HotOS 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-hi-interact-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270202T105959Z
+DTEND:20270202T115959Z
+SUMMARY:[C] INTERACT 2027 截稿
+DESCRIPTION:IFIP TC13 International Conference on Human-Computer Interactio
+ n\n综合评级: C (CCF第七版: C / 清华2019: N)\n会议日期: August
+  23-27\, 2027\n地点: Tallinn\, Estonia\n官网: https://interact2027.org
+ /
+LOCATION:Tallinn\, Estonia
+URL:https://interact2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:INTERACT 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:INTERACT 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-hi-interact-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270126T105959Z
+DTEND:20270126T115959Z
+SUMMARY:[C] INTERACT 2027 摘要截止 (Abstract)
+DESCRIPTION:IFIP TC13 International Conference on Human-Computer Interactio
+ n\n综合评级: C (CCF第七版: C / 清华2019: N)\n会议日期: August
+  23-27\, 2027\n地点: Tallinn\, Estonia\n官网: https://interact2027.org
+ /
+URL:https://interact2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:INTERACT 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-sc-securecomm-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270202T105959Z
+DTEND:20270202T115959Z
+SUMMARY:[C] SecureComm 2027 截稿
+DESCRIPTION:International Conference on Security and Privacy in Communicati
+ on Networks\n综合评级: C (CCF第七版: C / 清华2019: N)\n轮次说
+ 明: Full Paper Submission deadline (Cycle 1)\n会议日期: October 15-18
+ \, 2027\n地点: Hefei\, China\n官网: https://securecomm.eai-conferences
+ .org/2027/
+LOCATION:Hefei\, China
+URL:https://securecomm.eai-conferences.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SecureComm 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SecureComm 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-nw-sigcomm-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270203T105959Z
+DTEND:20270203T115959Z
+SUMMARY:[A] SIGCOMM 2027 截稿
+DESCRIPTION:ACM International Conference on Applications\, Technologies\, A
+ rchitectures\, and Protocols for Computer Communication\n综合评级: A (
+ CCF第七版: A / 清华2019: A)\n会议日期: August 8 - 12\, 2027\n地
+ 点: Bangkok\, Thailand\n官网: https://conferences.sigcomm.org/sigcomm/2
+ 027/
+LOCATION:Bangkok\, Thailand
+URL:https://conferences.sigcomm.org/sigcomm/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SIGCOMM 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SIGCOMM 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-casa-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270204T225959Z
+DTEND:20270204T235959Z
+SUMMARY:[C] CASA 2027 截稿
+DESCRIPTION:International Conference on Computer Animation and Social Agent
+ s\n综合评级: C (CCF第七版: C / 清华2019: N)\n会议日期: June 4
+ -6\, 2027\n地点: Xi'an\, China\n官网: https://www.cgs-network.org/casa
+ xr27/
+LOCATION:Xi'an\, China
+URL:https://www.cgs-network.org/casaxr27/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CASA 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CASA 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ct-ccc-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270206T105959Z
+DTEND:20270206T115959Z
+SUMMARY:[A] CCC 2027 截稿
+DESCRIPTION:Computational Complexity Conference\n综合评级: A (CCF第七
+ 版: B / 清华2019: A)\n会议日期: July 19-22\, 2027\n地点: Seattle\
+ , Washington\, USA\n官网: https://computationalcomplexity.org/Archive/20
+ 27/cfp.html
+LOCATION:Seattle\, Washington\, USA
+URL:https://computationalcomplexity.org/Archive/2027/cfp.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CCC 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CCC 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-hi-gi-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270206T105959Z
+DTEND:20270206T115959Z
+SUMMARY:[C] GI 2027 截稿
+DESCRIPTION:Graphics Interface\n综合评级: C (CCF第七版: C / 清华20
+ 19: N)\n会议日期: June 15-18\, 2027\n地点: Winnipeg\, Canada\n官网
+ : https://conferences.graphicsinterface.org/2027
+LOCATION:Winnipeg\, Canada
+URL:https://conferences.graphicsinterface.org/2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GI 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GI 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-hi-whc-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270206T105959Z
+DTEND:20270206T115959Z
+SUMMARY:[C] WHC 2027 截稿
+DESCRIPTION:IEEE World Haptics Conference\n综合评级: C (CCF第七版: C
+  / 清华2019: N)\n会议日期: July 13-16\, 2027\n地点: Boston\, Massa
+ chusetts\, USA\n官网: https://2027.worldhaptics.org/
+LOCATION:Boston\, Massachusetts\, USA
+URL:https://2027.worldhaptics.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WHC 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WHC 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-hi-whc-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270130T105959Z
+DTEND:20270130T115959Z
+SUMMARY:[C] WHC 2027 摘要截止 (Abstract)
+DESCRIPTION:IEEE World Haptics Conference\n综合评级: C (CCF第七版: C
+  / 清华2019: N)\n会议日期: July 13-16\, 2027\n地点: Boston\, Massa
+ chusetts\, USA\n官网: https://2027.worldhaptics.org/
+URL:https://2027.worldhaptics.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WHC 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-eusipco-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270207T105959Z
+DTEND:20270207T115959Z
+SUMMARY:[专会] EUSIPCO 2027 截稿
+DESCRIPTION:European Signal Processing Conference\n综合评级: 无 (CCF
+ 第七版: N / 清华2019: N)\n备注: 欧洲信号处理大会（音频/
+ 声学活跃，CCF/清华未收录）\n会议日期: August 30 - September
+  3\, 2027\n地点: Darmstadt\, Germany\n官网: https://eusipco2027.de/
+LOCATION:Darmstadt\, Germany
+URL:https://eusipco2027.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EUSIPCO 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EUSIPCO 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-spm-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270208T105959Z
+DTEND:20270208T115959Z
+SUMMARY:[B] SPM 2027 截稿
+DESCRIPTION:Symposium on Solid and Physical Modeling\n综合评级: B (CCF
+ 第七版: B / 清华2019: B)\n轮次说明: First review notification: Ma
+ r 26\, 2027\; revised paper due: Apr 23\, 2027\n会议日期: June 21-25\,
+  2027\n地点: Singapore\n官网: https://spmconf2027.github.io/
+LOCATION:Singapore
+URL:https://spmconf2027.github.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SPM 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SPM 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-spm-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270201T105959Z
+DTEND:20270201T115959Z
+SUMMARY:[B] SPM 2027 摘要截止 (Abstract)
+DESCRIPTION:Symposium on Solid and Physical Modeling\n综合评级: B (CCF
+ 第七版: B / 清华2019: B)\n轮次说明: First review notification: Ma
+ r 26\, 2027\; revised paper due: Apr 23\, 2027\n会议日期: June 21-25\,
+  2027\n地点: Singapore\n官网: https://spmconf2027.github.io/
+URL:https://spmconf2027.github.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SPM 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-interspeech-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270210T105959Z
+DTEND:20270210T115959Z
+SUMMARY:[B] InterSpeech 2027 截稿
+DESCRIPTION:Conference of the International Speech Communication Associatio
+ n\n综合评级: B (CCF第七版: B / 清华2019: N)\n轮次说明: Regula
+ r papers\; rebuttal April 13-20. Date-only milestones use AoE end-of-day c
+ onvention\, converted to UTC.\n备注: 语音/音频第一本命旗舰会 
+ · CCF B（清华 2019 未收录）\n会议日期: August 29 - September 2
+ \, 2027\n地点: São Paulo\, Brazil\n官网: https://interspeech2027.org/
+LOCATION:São Paulo\, Brazil
+URL:https://interspeech2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:InterSpeech 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:InterSpeech 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-ecoop-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270212T105959Z
+DTEND:20270212T115959Z
+SUMMARY:[B] ECOOP 2027 截稿
+DESCRIPTION:European Conference on Object-Oriented Programming\n综合评
+ 级: B (CCF第七版: B / 清华2019: B)\n轮次说明: Submission R2\n会
+ 议日期: June 28 - July 2\, 2027\n地点: Turin\, Italy\n官网: https:/
+ /2027.ecoop.org/
+LOCATION:Turin\, Italy
+URL:https://2027.ecoop.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ECOOP 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ECOOP 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-sc-sacmat-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270213T105959Z
+DTEND:20270213T115959Z
+SUMMARY:[C] SACMAT 2027 截稿
+DESCRIPTION:ACM Symposium on Access Control Models and Technologies\n综合
+ 评级: C (CCF第七版: C / 清华2019: N)\n轮次说明: Second Cycle\n
+ 会议日期: July 19-21\, 2027\n地点: Durham\, England\, United Kingdom
+ \n官网: https://www.sacmat.org/2027/
+LOCATION:Durham\, England\, United Kingdom
+URL:https://www.sacmat.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SACMAT 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SACMAT 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-hi-mobilehci-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270218T105959Z
+DTEND:20270218T115959Z
+SUMMARY:[B] MobileHCI 2027 截稿
+DESCRIPTION:ACM International Conference on Mobile Human-Computer Interacti
+ on\n综合评级: B (CCF第七版: B / 清华2019: B)\n会议日期: Septe
+ mber 20-23\, 2027\n地点: Limassol\, Cyprus\n官网: https://mobilehci.ac
+ m.org/2027/
+LOCATION:Limassol\, Cyprus
+URL:https://mobilehci.acm.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MobileHCI 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MobileHCI 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-hi-mobilehci-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270211T105959Z
+DTEND:20270211T115959Z
+SUMMARY:[B] MobileHCI 2027 摘要截止 (Abstract)
+DESCRIPTION:ACM International Conference on Mobile Human-Computer Interacti
+ on\n综合评级: B (CCF第七版: B / 清华2019: B)\n会议日期: Septe
+ mber 20-23\, 2027\n地点: Limassol\, Cyprus\n官网: https://mobilehci.ac
+ m.org/2027/
+URL:https://mobilehci.acm.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MobileHCI 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-nw-icccn-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270220T105959Z
+DTEND:20270220T115959Z
+SUMMARY:[C] ICCCN 2027 截稿
+DESCRIPTION:IEEE International Conference on Computer Communications and Ne
+ tworks\n综合评级: C (CCF第七版: C / 清华2019: N)\n会议日期: J
+ uly 12-15\, 2027\n地点: Rome\, Italy\n官网: http://www.icccn.org/ICCCN
+ 27/
+LOCATION:Rome\, Italy
+URL:http://www.icccn.org/ICCCN27/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICCCN 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICCCN 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-nw-icccn-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270213T105959Z
+DTEND:20270213T115959Z
+SUMMARY:[C] ICCCN 2027 摘要截止 (Abstract)
+DESCRIPTION:IEEE International Conference on Computer Communications and Ne
+ tworks\n综合评级: C (CCF第七版: C / 清华2019: N)\n会议日期: J
+ uly 12-15\, 2027\n地点: Rome\, Italy\n官网: http://www.icccn.org/ICCCN
+ 27/
+URL:http://www.icccn.org/ICCCN27/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICCCN 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ct-cade-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270223T105959Z
+DTEND:20270223T115959Z
+SUMMARY:[B] CADE 2027 截稿
+DESCRIPTION:The Conference on Automated Deduction\n综合评级: B (CCF第
+ 七版: B / 清华2019: B)\n会议日期: August 22-25\, 2027\n地点: Nij
+ megen\, Netherlands\n官网: https://fscd-cade.science.ru.nl/
+LOCATION:Nijmegen\, Netherlands
+URL:https://fscd-cade.science.ru.nl/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CADE 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CADE 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ct-cade-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270216T105959Z
+DTEND:20270216T115959Z
+SUMMARY:[B] CADE 2027 摘要截止 (Abstract)
+DESCRIPTION:The Conference on Automated Deduction\n综合评级: B (CCF第
+ 七版: B / 清华2019: B)\n会议日期: August 22-25\, 2027\n地点: Nij
+ megen\, Netherlands\n官网: https://fscd-cade.science.ru.nl/
+URL:https://fscd-cade.science.ru.nl/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CADE 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ct-sat-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270223T105959Z
+DTEND:20270223T115959Z
+SUMMARY:[B] SAT 2027 截稿
+DESCRIPTION:International Conference on Theory and Applications of Satisfia
+ bility Testing\n综合评级: B (CCF第七版: B / 清华2019: B)\n会议
+ 日期: July 5-9\, 2027\n地点: Barcelona\, Spain\n官网: https://satisf
+ iability.org/SAT27/
+LOCATION:Barcelona\, Spain
+URL:https://satisfiability.org/SAT27/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SAT 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SAT 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ct-sat-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270216T105959Z
+DTEND:20270216T115959Z
+SUMMARY:[B] SAT 2027 摘要截止 (Abstract)
+DESCRIPTION:International Conference on Theory and Applications of Satisfia
+ bility Testing\n综合评级: B (CCF第七版: B / 清华2019: B)\n会议
+ 日期: July 5-9\, 2027\n地点: Barcelona\, Spain\n官网: https://satisf
+ iability.org/SAT27/
+URL:https://satisfiability.org/SAT27/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SAT 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-mx-miccai-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270226T065959Z
+DTEND:20270226T075959Z
+SUMMARY:[B] MICCAI 2027 截稿
+DESCRIPTION:International Conference on Medical Image Computing and Compute
+ r Assisted Intervention\n综合评级: B (CCF第七版: B / 清华2019: B)
+ \n会议日期: September 28-30\, 2027\n地点: Auckland\, New Zealand\n
+ 官网: https://conferences.miccai.org/2027/en/
+LOCATION:Auckland\, New Zealand
+URL:https://conferences.miccai.org/2027/en/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MICCAI 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MICCAI 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-mx-miccai-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270212T065959Z
+DTEND:20270212T075959Z
+SUMMARY:[B] MICCAI 2027 摘要截止 (Abstract)
+DESCRIPTION:International Conference on Medical Image Computing and Compute
+ r Assisted Intervention\n综合评级: B (CCF第七版: B / 清华2019: B)
+ \n会议日期: September 28-30\, 2027\n地点: Auckland\, New Zealand\n
+ 官网: https://conferences.miccai.org/2027/en/
+URL:https://conferences.miccai.org/2027/en/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MICCAI 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-icfp-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270226T105959Z
+DTEND:20270226T115959Z
+SUMMARY:[B] ICFP 2027 截稿
+DESCRIPTION:International Conference on Function Programming\n综合评级:
+  B (CCF第七版: B / 清华2019: B)\n会议日期: September 26 - October
+  1\, 2027\n地点: Nijmegen\, Netherlands\n官网: https://icfp27.sigplan.
+ org/
+LOCATION:Nijmegen\, Netherlands
+URL:https://icfp27.sigplan.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICFP 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICFP 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-icsme-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270227T105959Z
+DTEND:20270227T115959Z
+SUMMARY:[B] ICSME 2027 截稿
+DESCRIPTION:International Conference on Software Maintenance and Evolution\
+ n综合评级: B (CCF第七版: B / 清华2019: B)\n轮次说明: Research
+  Papers Track\n会议日期: September 7-11\, 2027\n地点: Toronto\, Cana
+ da\n官网: https://conf.researchr.org/home/icsme-2027
+LOCATION:Toronto\, Canada
+URL:https://conf.researchr.org/home/icsme-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICSME 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICSME 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-icsme-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270220T105959Z
+DTEND:20270220T115959Z
+SUMMARY:[B] ICSME 2027 摘要截止 (Abstract)
+DESCRIPTION:International Conference on Software Maintenance and Evolution\
+ n综合评级: B (CCF第七版: B / 清华2019: B)\n轮次说明: Research
+  Papers Track\n会议日期: September 7-11\, 2027\n地点: Toronto\, Cana
+ da\n官网: https://conf.researchr.org/home/icsme-2027
+URL:https://conf.researchr.org/home/icsme-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICSME 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-sc-pets-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270301T105959Z
+DTEND:20270301T115959Z
+SUMMARY:[B] PETS 2027 截稿
+DESCRIPTION:Privacy Enhancing Technologies Symposium\n综合评级: B (CCF
+ 第七版: C / 清华2019: B)\n轮次说明: Issue 4 Paper Submission Dead
+ line\n会议日期: July 19-24\, 2027\n地点: Delft\, The Netherlands\n
+ 官网: https://petsymposium.org/cfp27.php
+LOCATION:Delft\, The Netherlands
+URL:https://petsymposium.org/cfp27.php
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PETS 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PETS 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-ieeecec-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270301T105959Z
+DTEND:20270301T115959Z
+SUMMARY:[C] IEEE CEC 2027 截稿
+DESCRIPTION:IEEE Congress on Evolutionary Computation\n综合评级: C (CCF
+ 第七版: C / 清华2019: N)\n会议日期: July 25-28\, 2027\n地点: Ed
+ inburgh\, Scotland\, UK\n官网: https://ieeecec.org/2027
+LOCATION:Edinburgh\, Scotland\, UK
+URL:https://ieeecec.org/2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IEEE CEC 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IEEE CEC 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-iros-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270302T105959Z
+DTEND:20270302T115959Z
+SUMMARY:[B] IROS 2027 截稿
+DESCRIPTION:IEEE/RSJ International Conference on Intelligent Robots and Sys
+ tems\n综合评级: B (CCF第七版: C / 清华2019: B)\n轮次说明: Pap
+ er submission deadline: March 1\, 2027\; exact cutoff time and timezone no
+ t specified on the official IEEE RAS event page\n备注: 清华 2019 认
+ 定为 B 类（CCF C）· 智能机器人顶会\n会议日期: September 2
+ 7 - October 1\, 2027\n地点: Florence\, Italy\n官网: https://2027.ieee-
+ iros.org/
+LOCATION:Florence\, Italy
+URL:https://2027.ieee-iros.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IROS 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IROS 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-re-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270302T105959Z
+DTEND:20270302T115959Z
+SUMMARY:[B] RE 2027 截稿
+DESCRIPTION:IEEE International Requirements Engineering Conference\n综合
+ 评级: B (CCF第七版: B / 清华2019: B)\n轮次说明: Research Papers
+ \n会议日期: August 23-27\, 2027\n地点: Milan\, Italy\n官网: https:
+ //conf.researchr.org/home/RE-2027
+LOCATION:Milan\, Italy
+URL:https://conf.researchr.org/home/RE-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RE 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RE 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-re-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270223T105959Z
+DTEND:20270223T115959Z
+SUMMARY:[B] RE 2027 摘要截止 (Abstract)
+DESCRIPTION:IEEE International Requirements Engineering Conference\n综合
+ 评级: B (CCF第七版: B / 清华2019: B)\n轮次说明: Research Papers
+ \n会议日期: August 23-27\, 2027\n地点: Milan\, Italy\n官网: https:
+ //conf.researchr.org/home/RE-2027
+URL:https://conf.researchr.org/home/RE-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RE 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-sc-acisp-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270302T105959Z
+DTEND:20270302T115959Z
+SUMMARY:[C] ACISP 2027 截稿
+DESCRIPTION:Australasia Conference on Information Security and Privacy\n综
+ 合评级: C (CCF第七版: C / 清华2019: N)\n轮次说明: 2nd round De
+ adline\n会议日期: July 7-10\, 2027\n地点: Melbourne\, Australia\n官
+ 网: https://acisp.org/
+LOCATION:Melbourne\, Australia
+URL:https://acisp.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACISP 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACISP 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-icdar-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270306T105959Z
+DTEND:20270306T115959Z
+SUMMARY:[B] ICDAR 2027 截稿
+DESCRIPTION:International Conference on Document Analysis and Recognition\n
+ 综合评级: B (CCF第七版: C / 清华2019: B)\n轮次说明: Conferenc
+ e track\n会议日期: August 18 - 22\, 2027\n地点: Kuala Lumpur\, Malay
+ sia\n官网: https://icdar2027.org/
+LOCATION:Kuala Lumpur\, Malaysia
+URL:https://icdar2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICDAR 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICDAR 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-icdar-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270227T105959Z
+DTEND:20270227T115959Z
+SUMMARY:[B] ICDAR 2027 摘要截止 (Abstract)
+DESCRIPTION:International Conference on Document Analysis and Recognition\n
+ 综合评级: B (CCF第七版: C / 清华2019: B)\n轮次说明: Conferenc
+ e track\n会议日期: August 18 - 22\, 2027\n地点: Kuala Lumpur\, Malay
+ sia\n官网: https://icdar2027.org/
+URL:https://icdar2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICDAR 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-icpr-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270309T105959Z
+DTEND:20270309T115959Z
+SUMMARY:[B] ICPR 2027 截稿
+DESCRIPTION:International Conference on Pattern Recognition\n综合评级: 
+ B (CCF第七版: C / 清华2019: B)\n轮次说明: All dates tentative\; M
+ arch 1 is paper registration\; author rebuttal May 17 (provisional\, cutof
+ f unspecified)\n会议日期: October 4-6 and 14-15\, 2027\n地点: Online
+ \n官网: https://www.icpr2027.com/
+LOCATION:Online
+URL:https://www.icpr2027.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICPR 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICPR 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-icpr-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270302T105959Z
+DTEND:20270302T115959Z
+SUMMARY:[B] ICPR 2027 摘要截止 (Abstract)
+DESCRIPTION:International Conference on Pattern Recognition\n综合评级: 
+ B (CCF第七版: C / 清华2019: B)\n轮次说明: All dates tentative\; M
+ arch 1 is paper registration\; author rebuttal May 17 (provisional\, cutof
+ f unspecified)\n会议日期: October 4-6 and 14-15\, 2027\n地点: Online
+ \n官网: https://www.icpr2027.com/
+URL:https://www.icpr2027.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICPR 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-smi-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270309T105959Z
+DTEND:20270309T115959Z
+SUMMARY:[C] SMI 2027 截稿
+DESCRIPTION:Shape Modeling International\n综合评级: C (CCF第七版: C 
+ / 清华2019: N)\n轮次说明: Abstract submission is a soft deadline\n
+ 会议日期: June 21-25\, 2027\n地点: Singapore\n官网: https://smicon
+ f.github.io/2027/
+LOCATION:Singapore
+URL:https://smiconf.github.io/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SMI 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SMI 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-smi-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270302T105959Z
+DTEND:20270302T115959Z
+SUMMARY:[C] SMI 2027 摘要截止 (Abstract)
+DESCRIPTION:Shape Modeling International\n综合评级: C (CCF第七版: C 
+ / 清华2019: N)\n轮次说明: Abstract submission is a soft deadline\n
+ 会议日期: June 21-25\, 2027\n地点: Singapore\n官网: https://smicon
+ f.github.io/2027/
+URL:https://smiconf.github.io/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SMI 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-db-apwebwaim-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270310T105959Z
+DTEND:20270310T115959Z
+SUMMARY:[C] APWeb-WAIM 2027 截稿
+DESCRIPTION:APWeb-WAIM joint international conference on Web and Big Data\n
+ 综合评级: C (CCF第七版: C / 清华2019: N)\n会议日期: August 29
+ -31\, 2027\n地点: Guiyang\, China / Online\n官网: https://conferences.
+ sigappfr.org/apweb2027/
+LOCATION:Guiyang\, China / Online
+URL:https://conferences.sigappfr.org/apweb2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:APWeb-WAIM 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:APWeb-WAIM 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-mx-icic-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270316T105959Z
+DTEND:20270316T115959Z
+SUMMARY:[C] ICIC 2027 截稿
+DESCRIPTION:International Conference on Intelligent Computing\n综合评级
+ : C (CCF第七版: C / 清华2019: N)\n轮次说明: Regular papers\; rebu
+ ttal notification April 15\, 2027\n会议日期: July 22-26\, 2027\n地点
+ : Jinan\, China\n官网: http://ic-icc.cn/2027/index.php
+LOCATION:Jinan\, China
+URL:http://ic-icc.cn/2027/index.php
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICIC 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICIC 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-models-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270320T105959Z
+DTEND:20270320T115959Z
+SUMMARY:[B] MoDELS 2027 截稿
+DESCRIPTION:International Conference on Model Driven Engineering Languages 
+ and Systems\n综合评级: B (CCF第七版: B / 清华2019: B)\n会议日
+ 期: TBD\n地点: Budapest\, Hungary\n官网: https://conf.researchr.org/h
+ ome/models-2027
+LOCATION:Budapest\, Hungary
+URL:https://conf.researchr.org/home/models-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MoDELS 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MoDELS 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-models-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270313T105959Z
+DTEND:20270313T115959Z
+SUMMARY:[B] MoDELS 2027 摘要截止 (Abstract)
+DESCRIPTION:International Conference on Model Driven Engineering Languages 
+ and Systems\n综合评级: B (CCF第七版: B / 清华2019: B)\n会议日
+ 期: TBD\n地点: Budapest\, Hungary\n官网: https://conf.researchr.org/h
+ ome/models-2027
+URL:https://conf.researchr.org/home/models-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MoDELS 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-icip-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270401T105959Z
+DTEND:20270401T115959Z
+SUMMARY:[B] ICIP 2027 截稿
+DESCRIPTION:The IEEE International Conference on Image Processing\n综合
+ 评级: B (CCF第七版: C / 清华2019: B)\n会议日期: November 29-Dec
+ ember 3\, 2027\n地点: Singapore\n官网: https://2027.ieeeicip.org/
+LOCATION:Singapore
+URL:https://2027.ieeeicip.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICIP 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICIP 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-sc-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270402T105959Z
+DTEND:20270402T115959Z
+SUMMARY:[A] SC 2027 截稿
+DESCRIPTION:International Conference for High Performance Computing\, Netwo
+ rking\, Storage\, and Analysis\n综合评级: A (CCF第七版: A / 清华2
+ 019: A)\n会议日期: November 14-19\, 2027\n地点: Denver\, Colorado\, 
+ USA\n官网: https://sc27.supercomputing.org/
+LOCATION:Denver\, Colorado\, USA
+URL:https://sc27.supercomputing.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SC 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SC 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ds-sc-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270326T105959Z
+DTEND:20270326T115959Z
+SUMMARY:[A] SC 2027 摘要截止 (Abstract)
+DESCRIPTION:International Conference for High Performance Computing\, Netwo
+ rking\, Storage\, and Analysis\n综合评级: A (CCF第七版: A / 清华2
+ 019: A)\n会议日期: November 14-19\, 2027\n地点: Denver\, Colorado\, 
+ USA\n官网: https://sc27.supercomputing.org/
+URL:https://sc27.supercomputing.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SC 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-nw-imc-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270408T105959Z
+DTEND:20270408T115959Z
+SUMMARY:[A] IMC 2027 截稿
+DESCRIPTION:ACM Internet Measurement Conference\n综合评级: A (CCF第七
+ 版: B / 清华2019: A)\n轮次说明: Cycle 2\n会议日期: Oct 25-29\, 
+ 2027\n地点: Atlanta\, GA\, USA\n官网: https://conferences.sigcomm.org/
+ imc/2027/
+LOCATION:Atlanta\, GA\, USA
+URL:https://conferences.sigcomm.org/imc/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IMC 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IMC 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-nw-imc-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270401T105959Z
+DTEND:20270401T115959Z
+SUMMARY:[A] IMC 2027 摘要截止 (Abstract)
+DESCRIPTION:ACM Internet Measurement Conference\n综合评级: A (CCF第七
+ 版: B / 清华2019: A)\n轮次说明: Cycle 2\n会议日期: Oct 25-29\, 
+ 2027\n地点: Atlanta\, GA\, USA\n官网: https://conferences.sigcomm.org/
+ imc/2027/
+URL:https://conferences.sigcomm.org/imc/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IMC 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-se-oopsla-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270408T105959Z
+DTEND:20270408T115959Z
+SUMMARY:[A] OOPSLA 2027 截稿
+DESCRIPTION:Conference on Object-Oriented Programming Systems\, Languages\,
+  and Applications\n综合评级: A (CCF第七版: A / 清华2019: A)\n轮
+ 次说明: Submission Deadline Round 2\n会议日期: October 13-15\, 2027
+ \n地点: Prague\, Czechia\n官网: https://2027.splashcon.org/track/splas
+ hoopsla2027
+LOCATION:Prague\, Czechia
+URL:https://2027.splashcon.org/track/splashoopsla2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OOPSLA 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OOPSLA 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-hi-uist-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270408T105959Z
+DTEND:20270408T115959Z
+SUMMARY:[A] UIST 2027 截稿
+DESCRIPTION:ACM Symposium on User Interface Software and Technology\n综合
+ 评级: A (CCF第七版: A / 清华2019: A)\n会议日期: October 27-29\,
+  2027\n地点: VIECON - Vienna Congress & Convention Center\, Vienna\, Aus
+ tria\n官网: https://uist.acm.org/2027/
+LOCATION:VIECON - Vienna Congress & Convention Center\, Vienna\, Austria
+URL:https://uist.acm.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UIST 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UIST 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-hi-uist-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270401T105959Z
+DTEND:20270401T115959Z
+SUMMARY:[A] UIST 2027 摘要截止 (Abstract)
+DESCRIPTION:ACM Symposium on User Interface Software and Technology\n综合
+ 评级: A (CCF第七版: A / 清华2019: A)\n会议日期: October 27-29\,
+  2027\n地点: VIECON - Vienna Congress & Convention Center\, Vienna\, Aus
+ tria\n官网: https://uist.acm.org/2027/
+URL:https://uist.acm.org/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UIST 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-ijcb-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270411T105959Z
+DTEND:20270411T115959Z
+SUMMARY:[B] IJCB 2027 截稿
+DESCRIPTION:International Joint Conference on Biometrics\n综合评级: B (
+ CCF第七版: C / 清华2019: B)\n会议日期: September 13-17\, 2027\n
+ 地点: Foz do Iguaçu\, Brazil\n官网: https://ijcb2027.ieee-biometrics.
+ org/
+LOCATION:Foz do Iguaçu\, Brazil
+URL:https://ijcb2027.ieee-biometrics.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IJCB 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IJCB 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-ecai-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270415T105959Z
+DTEND:20270415T115959Z
+SUMMARY:[B] ECAI 2027 截稿
+DESCRIPTION:European Conference on Artificial Intelligence\n综合评级: B
+  (CCF第七版: B / 清华2019: N)\n备注: 欧洲人工智能大会 CCF B
+ \n会议日期: October 4-7\, 2027\n地点: Athens\, Greece\n官网: https
+ ://ecai2027.org/
+LOCATION:Athens\, Greece
+URL:https://ecai2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ECAI 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ECAI 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-cgi-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270421T225959Z
+DTEND:20270421T235959Z
+SUMMARY:[C] CGI 2027 截稿
+DESCRIPTION:Computer Graphics International\n综合评级: C (CCF第七版:
+  C / 清华2019: N)\n轮次说明: Regular conference papers (LNCS proceed
+ ings track)\n会议日期: July 5-9\, 2027\n地点: Cairns\, Australia\n
+ 官网: https://cgs-network.org/cgi27/
+LOCATION:Cairns\, Australia
+URL:https://cgs-network.org/cgi27/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CGI 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CGI 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:waspaa-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270422T105959Z
+DTEND:20270422T115959Z
+SUMMARY:[专会] WASPAA 2027 截稿
+DESCRIPTION:IEEE Workshop on Applications of Signal Processing to Audio and
+  Acoustics\n综合评级: 无 (CCF第七版: N / 清华2019: N)\n轮次说
+ 明: Regular paper submission\n备注: 声学/音频增强/空间音频国
+ 际顶会（奇数年办 · CCF/清华均未收录，注意考核口径）
+ \n会议日期: September 19-22\, 2027\n地点: Levi\, Finland\n官网: ht
+ tps://waspaa.com/
+LOCATION:Levi\, Finland
+URL:https://waspaa.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WASPAA 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WASPAA 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ct-fscd-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270427T105959Z
+DTEND:20270427T115959Z
+SUMMARY:[C] FSCD 2027 截稿
+DESCRIPTION:International Conference on Formal Structures for Computation a
+ nd Deduction\n综合评级: C (CCF第七版: C / 清华2019: N)\n会议日
+ 期: August 23-26\, 2027\n地点: Nijmegen\, Netherlands\n官网: https://
+ fscd-cade.science.ru.nl/
+LOCATION:Nijmegen\, Netherlands
+URL:https://fscd-cade.science.ru.nl/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FSCD 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FSCD 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ct-fscd-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270420T105959Z
+DTEND:20270420T115959Z
+SUMMARY:[C] FSCD 2027 摘要截止 (Abstract)
+DESCRIPTION:International Conference on Formal Structures for Computation a
+ nd Deduction\n综合评级: C (CCF第七版: C / 清华2019: N)\n会议日
+ 期: August 23-26\, 2027\n地点: Nijmegen\, Netherlands\n官网: https://
+ fscd-cade.science.ru.nl/
+URL:https://fscd-cade.science.ru.nl/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FSCD 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-kr-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270429T105959Z
+DTEND:20270429T115959Z
+SUMMARY:[B] KR 2027 截稿
+DESCRIPTION:International Conference on Principles of Knowledge Representat
+ ion and Reasoning\n综合评级: B (CCF第七版: B / 清华2019: N)\n轮
+ 次说明: Main track\; author response period: June 15-18\, 2027\n会议
+ 日期: September 21-24\, 2027\n地点: Buenos Aires\, Argentina\n官网: 
+ https://kr.org/KR2027/
+LOCATION:Buenos Aires\, Argentina
+URL:https://kr.org/KR2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KR 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KR 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-kr-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270424T105959Z
+DTEND:20270424T115959Z
+SUMMARY:[B] KR 2027 摘要截止 (Abstract)
+DESCRIPTION:International Conference on Principles of Knowledge Representat
+ ion and Reasoning\n综合评级: B (CCF第七版: B / 清华2019: N)\n轮
+ 次说明: Main track\; author response period: June 15-18\, 2027\n会议
+ 日期: September 21-24\, 2027\n地点: Buenos Aires\, Argentina\n官网: 
+ https://kr.org/KR2027/
+URL:https://kr.org/KR2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KR 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-db-icdm-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270607T105959Z
+DTEND:20270607T115959Z
+SUMMARY:[B] ICDM 2027 截稿
+DESCRIPTION:IEEE International Conference on Data Mining\n综合评级: B (
+ CCF第七版: B / 清华2019: B)\n轮次说明: Full papers\; dates are te
+ ntative and subject to change\n会议日期: November 15-18\, 2027\n地点
+ : Brisbane\, Australia\n官网: https://icdm2027-website.onrender.com/
+LOCATION:Brisbane\, Australia
+URL:https://icdm2027-website.onrender.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICDM 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICDM 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,2844 @@
+[
+  {
+    "name": "TOCS",
+    "full": "ACM Transactions on Computer Systems",
+    "category": "DS",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TPDS",
+    "full": "IEEE Transactions on Parallel and Distributed Systems",
+    "category": "DS",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TC",
+    "full": "IEEE Transactions on Computers",
+    "category": "DS",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TCAD",
+    "full": "IEEE Transactions On Computer-Aided Design Of Integrated Circuits And Systems",
+    "category": "DS",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TOS",
+    "full": "ACM Transactions on Storage",
+    "category": "DS",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TAAS",
+    "full": "ACM Transactions on Autonomous and Adaptive Systems",
+    "category": "DS",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "JPDC",
+    "full": "Journal Of Parallel and Distributed Computing",
+    "category": "DS",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TVLSI",
+    "full": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems",
+    "category": "DS",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TACO",
+    "full": "ACM Transactions on Architecture and Code Optimization",
+    "category": "DS",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "PARCO",
+    "full": "Parallel Computing",
+    "category": "DS",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TCC",
+    "full": "IEEE Transactions on Cloud Computing",
+    "category": "DS",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "JETC",
+    "full": "ACM Journal on Emerging Technologies in Computing Systems",
+    "category": "DS",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "Cluster Computing",
+    "category": "DS",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "ISCA",
+    "full": "International Symposium on Computer Architecture",
+    "category": "DS",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "FAST",
+    "full": "USENIX Conference on File and Storage Technologies",
+    "category": "DS",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "ASPLOS",
+    "full": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+    "category": "DS",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "EuroSys",
+    "full": "European Conference on Computer Systems",
+    "category": "DS",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "HPCA",
+    "full": "International Symposium on High-Performance Computer Architecture",
+    "category": "DS",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "SIGMETRICS",
+    "full": "International Conference on Measurement and Modeling Of Computer Systems",
+    "category": "DS",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "FPGA",
+    "full": "ACM/SIGDA International Symposium on Field-Programmable Gate Arrays",
+    "category": "DS",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "USENIX ATC",
+    "full": "USENIX Annual Technical Conference",
+    "category": "DS",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "MICRO",
+    "full": "IEEE/ACM International Symposium on Microarchitecture",
+    "category": "DS",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "SC",
+    "full": "International Conference for High Performance Computing, Networking, Storage, and Analysis",
+    "category": "DS",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "PPoPP",
+    "full": "ACM SIGPLAN Symposium on Principles & Practice Of Parallel Programming",
+    "category": "DS",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "DAC",
+    "full": "Design Automation Conference",
+    "category": "DS",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "HPDC",
+    "full": "International Symposium on High Performance Distributed Computing",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "SoCC",
+    "full": "ACM Symposium on Cloud Computing",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "RTAS",
+    "full": "Real-Time and Embedded Technology and Applications Symposium",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "MSST",
+    "full": "Mass Storage Systems and Technologies",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "CGO",
+    "full": "ACM/IEEE International Symposium on Code Generation and Optimization",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "PACT",
+    "full": "International Conference on Parallel Architectures and Compilation Techniques",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "CODES+ISSS",
+    "full": "International Conference on Hardware/Software Co-design and System Synthesis",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "PODC",
+    "full": "ACM Symposium on Principles Of Distributed Computing",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "VEE",
+    "full": "International Conference on Virtual Execution Environments",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "IPDPS",
+    "full": "International Parallel & Distributed Processing Symposium",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICS",
+    "full": "International Conference on Supercomputing",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "DATE",
+    "full": "Design, Automation & Test in Europe Conference",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "SPAA",
+    "full": "ACM Symposium on Parallelism in Algorithms and Architectures",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "Performance",
+    "full": "International Symposium on Computer Performance, Modeling, Measurements and Evaluation",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICDCS",
+    "full": "International Conference on Distributed Computing Systems",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICCAD",
+    "full": "International Conference on Computer-Aided Design",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "CCGRID",
+    "full": "IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "HOT CHIPS",
+    "full": "Hot Chips: A Symposium on High Performance Chips",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "CLUSTER",
+    "full": "IEEE International Conference on Cluster Computing",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ASP-DAC",
+    "full": "Asia and South Pacific Design Automation Conference",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ISLPED",
+    "full": "International Symposium on LOW Power Electronics and Design",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "IEEE International Conference on Cloud Computing",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "RTSS",
+    "full": "Real-Time Systems Symposium",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICCD",
+    "full": "International Conference on Computer Design",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ISCAS",
+    "full": "International Symposium on Circuits and Systems",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ISPD",
+    "full": "International Symposium on Physical Design",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICPP",
+    "full": "International Conference on Parallel Processing",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "IEDM",
+    "full": "IEEE International Electron Devices Meeting",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ISSCC",
+    "full": "International Solid-State Circuits Conference",
+    "category": "DS",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "JSAC",
+    "full": "IEEE Journal of Selected Areas in Communications",
+    "category": "NW",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TMC",
+    "full": "IEEE Transactions on Mobile Computing",
+    "category": "NW",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TON",
+    "full": "IEEE/ACM Transactions on Networking",
+    "category": "NW",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TCOM",
+    "full": "IEEE Transactions on Communications",
+    "category": "NW",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TWC",
+    "full": "IEEE Transactions on Wireless Communications",
+    "category": "NW",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "Wireless Networks",
+    "category": "NW",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TOSN",
+    "full": "ACM Transactions on Sensor Networks",
+    "category": "NW",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "Journal of Network and Computer Applications",
+    "category": "NW",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "CN",
+    "full": "Computer Networks",
+    "category": "NW",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "Ad hoc Networks",
+    "category": "NW",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TNSM",
+    "full": "IEEE Transactions on Network and Service Management",
+    "category": "NW",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "CC",
+    "full": "Computer Communications",
+    "category": "NW",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "MONET",
+    "full": "Mobile Networks & Applications",
+    "category": "NW",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TOMM",
+    "full": "ACM Transactions on Multimedia Computing, Communications and Applications",
+    "category": "NW",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TOIT",
+    "full": "ACM Transactions on Internet Technology",
+    "category": "NW",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TVT",
+    "full": "IEEE Transactions on Vehicular Technology",
+    "category": "NW",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "IEEE Transactions on Aerospace and Electronic Systems",
+    "category": "NW",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "IEEE Internet of Things Journal",
+    "category": "NW",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "通信学报",
+    "category": "NW",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "SIGCOMM",
+    "full": "ACM International Conference on the applications, technologies, architectures, and protocols for computer communication",
+    "category": "NW",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "NSDI",
+    "full": "Symposium on Network System Design and Implementation",
+    "category": "NW",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "MOBICOM",
+    "full": "ACM International Conference on Mobile Computing and Networking",
+    "category": "NW",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "MobiSys",
+    "full": "International Conference on Mobile Systems, Applications, and Services",
+    "category": "NW",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "IMC",
+    "full": "Internet Measurement Conference",
+    "category": "NW",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "IPSN",
+    "full": "International Conference on Information Processing in Sensor Networks",
+    "category": "NW",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "SenSys",
+    "full": "ACM Conference on Embedded Networked Sensor Systems",
+    "category": "NW",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "INFOCOM",
+    "full": "IEEE International Conference on Computer Communications",
+    "category": "NW",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "CoNEXT",
+    "full": "ACM International Conference on Emerging Networking Experiments and Technologies",
+    "category": "NW",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "ICNP",
+    "full": "International Conference on Network Protocols",
+    "category": "NW",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "MobiHoc",
+    "full": "International Symposium on Mobile Ad Hoc Networking and Computing",
+    "category": "NW",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "HotNets",
+    "full": "The Workshop on Hot Topics in Networks",
+    "category": "NW",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "Globecom",
+    "full": "IEEE Global Communications Conference",
+    "category": "NW",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICC",
+    "full": "IEEE International Conference on Communications",
+    "category": "NW",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "NOSSDAV",
+    "full": "International Workshop on Network and Operating System Support for Digital Audio and Video",
+    "category": "NW",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "SECON",
+    "full": "IEEE Communications Society Conference on Sensor and Ad Hoc Communications and Networks",
+    "category": "NW",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "Networking",
+    "full": "IFIP International Conferences on Networking",
+    "category": "NW",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "WoWMoM",
+    "full": "IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks",
+    "category": "NW",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "WCNC",
+    "full": "IEEE Wireless Communications & Networking Conference",
+    "category": "NW",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ANCS",
+    "full": "Architectures for Networking and Communications Systems",
+    "category": "NW",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "IWQoS",
+    "full": "International Workshop on Quality of Service",
+    "category": "NW",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "WiOpt",
+    "full": "The International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks",
+    "category": "NW",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICN",
+    "full": "ACM Conference on Information Centric Networking",
+    "category": "NW",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "CNSM",
+    "full": "International Conference on Network and Service Management",
+    "category": "NW",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "TIFS",
+    "full": "IEEE Transactions on Information Forensics and Security",
+    "category": "SC",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "",
+    "full": "Journal of Cryptology",
+    "category": "SC",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TDSC",
+    "full": "IEEE Transactions on Dependable and Secure Computing",
+    "category": "SC",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "",
+    "full": "Computers & Security",
+    "category": "SC",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "JCS",
+    "full": "Journal of Computer Security",
+    "category": "SC",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TOPS",
+    "full": "ACM Transactions on Privacy and Security",
+    "category": "SC",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "密码学报",
+    "category": "SC",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "S&P",
+    "full": "IEEE Symposium on Security and Privacy",
+    "category": "SC",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "NDSS",
+    "full": "ISOC Network and Distributed System Security Symposium",
+    "category": "SC",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "USENIX Security",
+    "full": "Usenix Security Symposium",
+    "category": "SC",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "CCS",
+    "full": "ACM Conference on Computer and Communications Security",
+    "category": "SC",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "EUROCRYPT",
+    "full": "European Cryptology Conference",
+    "category": "SC",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "CRYPTO",
+    "full": "International Cryptology Conference",
+    "category": "SC",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "CHES",
+    "full": "International Conference on Cryptographic Hardware and Embedded Systems",
+    "category": "SC",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "ASIACRYPT",
+    "full": "International Conference on the Theory and Application of Cryptology and Information Security",
+    "category": "SC",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "SOUPS",
+    "full": "Symposium On Usable Privacy and Security",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "FC",
+    "full": "Financial Cryptography and Data Security",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "PETS",
+    "full": "Privacy Enhancing Technologies Symposium",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "TCC",
+    "full": "Theory of Cryptography Conference",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "PKC",
+    "full": "International Workshop on Practice and Theory in Public Key Cryptography",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "DIMVA",
+    "full": "Detection of Intrusions and Malware & Vulnerability Assessment",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "CSFW",
+    "full": "IEEE Computer Security Foundations Workshop",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ESE",
+    "full": "Fast Software Encryption",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ESORICS",
+    "full": "European Symposium on Research in Computer Security",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "DSN",
+    "full": "The International Conference on Dependable Systems and Networks",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "RAID",
+    "full": "International Symposium on Recent Advances in Intrusion Detection",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "IM",
+    "full": "IFIP/IEEE International Symposium on Integrated Network Management",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "CT-RSA",
+    "full": "Cryptographer's Track at RSA Conference",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ACSAC",
+    "full": "Annual Computer Security Applications Conference",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "PAM",
+    "full": "Passive and Active Network Measurement Conference",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "SAC",
+    "full": "Selected Areas in Cryptography",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "AsiaCCS",
+    "full": "Asia Conference on Computer and Communications Security",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "WiSec",
+    "full": "ACM Conference on Security and Privacy in Wireless and Mobile Networks",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ACNS",
+    "full": "Applied Cryptography and Network Security",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "IH&MMSec",
+    "full": "ACM Workshop on Information Hiding and Multimedia Security",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "SEC",
+    "full": "IFIP International Information Security Conference",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "NOMS",
+    "full": "IEEE/IFIP Network Operations and Management Symposium",
+    "category": "SC",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "SICOMP",
+    "full": "SIAM Journal on Computing",
+    "category": "CT",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TIT",
+    "full": "IEEE Transactions on Information Theory",
+    "category": "CT",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TALG",
+    "full": "ACM Transactions on Algorithms",
+    "category": "CT",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "IANDC",
+    "full": "Information and Computation",
+    "category": "CT",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TOMS",
+    "full": "ACM Transactions on Mathematical Software",
+    "category": "CT",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "JCSS",
+    "full": "Journal Of Computer and System Sciences",
+    "category": "CT",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "FGCS",
+    "full": "Future Generatlon Computer Systems",
+    "category": "CT",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "Algorithmica",
+    "full": "Algorithmica",
+    "category": "CT",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "CC",
+    "full": "Computational complexlty",
+    "category": "CT",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "INFORMS",
+    "full": "INFORMS Journal on Computing",
+    "category": "CT",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TOCL",
+    "full": "ACM Transactions on Computational Logic",
+    "category": "CT",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "JGC",
+    "full": "Journal Of Grid Computing",
+    "category": "CT",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "FMSD",
+    "full": "Formal Methods in System Design",
+    "category": "CT",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "JGO",
+    "full": "Journal Of Global Optimization",
+    "category": "CT",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "JSC",
+    "full": "Journal Of Symbolic Computation",
+    "category": "CT",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "FAC",
+    "full": "Formal Aspects Of Computing",
+    "category": "CT",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TCS",
+    "full": "Theoretical Computer Science",
+    "category": "CT",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "STOC",
+    "full": "ACM Symposium on the Theory of Computing",
+    "category": "CT",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "FOCS",
+    "full": "IEEE Annual Symposium on Foundations of Computer Science",
+    "category": "CT",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "SODA",
+    "full": "ACM-SIAM Symposium on Discrete Algorithms",
+    "category": "CT",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "CAV",
+    "full": "Computer Aided Verification",
+    "category": "CT",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "UCS",
+    "full": "IEEE Symposium on Logic in Computer Science",
+    "category": "CT",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "CCC",
+    "full": "IEEE Conference on Computational Complexity",
+    "category": "CT",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "ICALP",
+    "full": "International Colloquium on Automata, Languages and Programming",
+    "category": "CT",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "SAT",
+    "full": "Theory and Applications of Satisfiability Testing",
+    "category": "CT",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "CADE/IJCAR",
+    "full": "International Conference on Automated Deduction/lnternational Joint Conference on Automated Reasoning",
+    "category": "CT",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "SoCG",
+    "full": "ACM Symposium on Computational Geometry",
+    "category": "CT",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "CONCUR",
+    "full": "International Conference on Concurrency Theory",
+    "category": "CT",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "STACS",
+    "full": "Symposium on Theoretical Aspects of Computer Science",
+    "category": "CT",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ESA",
+    "full": "European Symposium on Algorithms",
+    "category": "CT",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "CSL",
+    "full": "Computer Science Logic",
+    "category": "CT",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "FMCAD",
+    "full": "Formal Methods in Computer-Aided Design",
+    "category": "CT",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ITCS/ICS",
+    "full": "Innovations in Theoretical Computer Science",
+    "category": "CT",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "SWAT/WADS",
+    "full": "Scandinavian Symposium and Workshops on Algorithm Theory/ the Algorithms and Data Structures Symposium",
+    "category": "CT",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ISIT",
+    "full": "IEEE International Symposium on Information Theory",
+    "category": "CT",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "TSE",
+    "full": "IEEE Transactions on Software Engineering",
+    "category": "SE",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TOSEM",
+    "full": "ACM Transactions on Software Engineering and Methodology",
+    "category": "SE",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TOPLAS",
+    "full": "ACM Transactions on Programming Languages & Systems",
+    "category": "SE",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TSC",
+    "full": "IEEE Transactions on Service Computing",
+    "category": "SE",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "IST",
+    "full": "Information and Software Technology",
+    "category": "SE",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "ESE",
+    "full": "Empirical Software Engineering",
+    "category": "SE",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "SOSyM",
+    "full": "Software and System Modeling",
+    "category": "SE",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "RE",
+    "full": "Requlrements Englneerlng",
+    "category": "SE",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "JSS",
+    "full": "Journal of Systems and Software",
+    "category": "SE",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "ASE",
+    "full": "Automated Software Engineering",
+    "category": "SE",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "SCP",
+    "full": "Science Of Computer Programming",
+    "category": "SE",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "STTT",
+    "full": "International Journal on Software Tools for Technology Transfer",
+    "category": "SE",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "STVR",
+    "full": "Software Testing, Verification and Reliability",
+    "category": "SE",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "SPE",
+    "full": "Software: Practice and Experience",
+    "category": "SE",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "软件学报",
+    "category": "SE",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "OSDI",
+    "full": "USENIX Symposium on Operating Systems Design and implementations",
+    "category": "SE",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "ICSE",
+    "full": "International Conference on Software Engineering",
+    "category": "SE",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "SOSP",
+    "full": "ACM Symposium on Operating Systems Principles",
+    "category": "SE",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "POPL",
+    "full": "ACM SIGPLAN-SIGACT Symposium on Principles Of Programming Languages",
+    "category": "SE",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "PLDI",
+    "full": "ACM SIGPLAN Conference on Programming Language Design & Implementation",
+    "category": "SE",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "FSE/ESEC",
+    "full": "ACM SIGSOFT Symposium on the Foundation Of Software Engineering/ European Software Engineering Conference",
+    "category": "SE",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "ISSTA",
+    "full": "International Symposium on Software Testing and Analysls",
+    "category": "SE",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "OOPSLA",
+    "full": "Conference on Object-Oriented Programming Systems, Languages, and Applications",
+    "category": "SE",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "ASE",
+    "full": "International Conference on Automated Software Engineering",
+    "category": "SE",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "MSR",
+    "full": "Mining Software Repositories",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "SANER",
+    "full": "International Conference on Software Analysis, Evolution, and Reengineering",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "Middleware",
+    "full": "International Middleware Conference",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "EASE",
+    "full": "Evaluation and Assessment in Software Engineering",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICPC",
+    "full": "IEEE International Conference on Program Comprehension",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICSME",
+    "full": "International Conference on Software Maintenance and Evolution",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ISPASS",
+    "full": "IEEE International Symposium on Performance Analysis Of Systems and Software",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ECOOP",
+    "full": "European Conference on Object Oriented Programming",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICST",
+    "full": "IEEE International Conference 0 n Software Testing, Verification and Validation",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICFP",
+    "full": "International Conference on Function Programming",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "RE",
+    "full": "IEEE International Requirement Engineering Conference",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "CAiSE",
+    "full": "International Conference on Advanced Informatlon Systems Engineering",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "HotOS",
+    "full": "USENIX Workshop on Hot Topics in Operating Systems",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ETAPS",
+    "full": "European Joint Conferences on Theory and Practice Of Software",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "VMCAI",
+    "full": "International Conference on Verification, Model Checking, and Abstract Interpretatlon",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ISSRE",
+    "full": "International Symposium on Software Reliabillty Engineering",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "MoDELS",
+    "full": "International Conference on Model Driven Engineering Languages and Systems",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ESEM",
+    "full": "International Symposium on Empirical Software Engineering and Measurement",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "FM",
+    "full": "International Symposium on Formal Methods",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "EMSOFT",
+    "full": "International Conference on Embedded Software",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "SCC",
+    "full": "International Conference on Service Computing",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICWS",
+    "full": "International Conference on Web Services (Research Track)",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "CP",
+    "full": "International Conference on Principles and Practice of Constraint Programming",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ATVA",
+    "full": "International Symposium on Automated Technology for Verification and Analysis",
+    "category": "SE",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "TKDE",
+    "full": "IEEE Transactions on Knowledge and Data Engineering",
+    "category": "DB",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "VLDBJ",
+    "full": "The VLDB Journal",
+    "category": "DB",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TODS",
+    "full": "ACM Transactions on Database Systems",
+    "category": "DB",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TOIS",
+    "full": "ACM Transactions on Information Systems",
+    "category": "DB",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "I&M",
+    "full": "Information and Management",
+    "category": "DB",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "EJIS",
+    "full": "European Journal of Information Systems",
+    "category": "DB",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "IJGIS",
+    "full": "International Journal of Geographical Information Science",
+    "category": "DB",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "J. Strategic Inf. Sys.",
+    "full": "Journal of Strategic Information Systems",
+    "category": "DB",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "JASIST",
+    "full": "Journal of the American Society for Information Science and Technology",
+    "category": "DB",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "IPM",
+    "full": "Information Processing and Management",
+    "category": "DB",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "IS",
+    "full": "Information Systems",
+    "category": "DB",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "JWS",
+    "full": "Journal of Web Semantics",
+    "category": "DB",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "DMKD",
+    "full": "Data Mining and Knowledge Discovery",
+    "category": "DB",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "KAIS",
+    "full": "Knowledge and Information Systems",
+    "category": "DB",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TKDD",
+    "full": "ACM Transactions on Knowledge Discovery from Data",
+    "category": "DB",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "AEI",
+    "full": "Advanced Engineering Informatics",
+    "category": "DB",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "IJIS",
+    "full": "International Journal of Intelligent Systems",
+    "category": "DB",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TWEB",
+    "full": "ACM Transactions on the Web",
+    "category": "DB",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "Information Sciences",
+    "category": "DB",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "GeoInformatica",
+    "category": "DB",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "DKE",
+    "full": "Data and Knowledge Engineering",
+    "category": "DB",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "SIGMOD",
+    "full": "ACM Conference on Management Of Data",
+    "category": "DB",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "KDD",
+    "full": "ACM Knowledge Discovery and Data Mining",
+    "category": "DB",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "SIGIR",
+    "full": "International Conference on Research on Development in Information Retrieval",
+    "category": "DB",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "WSDM",
+    "full": "ACM International Conference on Web Search and Data Mining",
+    "category": "DB",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "VLDB",
+    "full": "International Conference on Very Large Data Bases",
+    "category": "DB",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "ICDE",
+    "full": "IEEE International Conference on Data Engineering",
+    "category": "DB",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "PODS",
+    "full": "ACM Symposium on Principles Of Database Systems",
+    "category": "DB",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "ISWC",
+    "full": "IEEE International Semantic Web Conference",
+    "category": "DB",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "CIKM",
+    "full": "ACM International Conference on Information and Knowledge Management",
+    "category": "DB",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "SDM",
+    "full": "SIAM International Conference on Data Mining",
+    "category": "DB",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICDT",
+    "full": "International Conference on Database Theory",
+    "category": "DB",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICDM",
+    "full": "International Conference on Data Mining",
+    "category": "DB",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ECIR",
+    "full": "European Conference on IR Research",
+    "category": "DB",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "EDBT",
+    "full": "International Conference on Extending Database Technology",
+    "category": "DB",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "CIDR",
+    "full": "International Conference on Innovative Data Systems Research",
+    "category": "DB",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "DASFAA",
+    "full": "Database Systems for Advanced Applications",
+    "category": "DB",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "TPAMI",
+    "full": "IEEE Trans on Pattern Analysis and Machine Intelligence",
+    "category": "AI",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "IJCV",
+    "full": "International Journal of Computer Vision",
+    "category": "AI",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "JMLR",
+    "full": "Journal of Machine Learning Research",
+    "category": "AI",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TR",
+    "full": "IEEE Transactions on Robotics",
+    "category": "AI",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "AI",
+    "full": "Artificial Intelligence",
+    "category": "AI",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TASLP",
+    "full": "IEEE Transactions on Audio Speech, and Language Processing",
+    "category": "AI",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TEC",
+    "full": "IEEE Transactions on Evolutionary Computation",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TNNLS",
+    "full": "IEEE Transactions on Neural Networks and learning systems",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "IEEE Transactions on Cybernetics",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TFS",
+    "full": "IEEE Transactions on Fuzzy Systems",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "PR",
+    "full": "Pattern Recognltlon",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TAC",
+    "full": "IEEE Transactions on Affective Computing",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "JBI",
+    "full": "Journal Of Biomedical Informatics",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "Neural Networks",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "KNOWLEDGE-BASED SYSTEMS",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "Expert Syst. Appl.",
+    "full": "Expert Systems with Applications",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "PRL",
+    "full": "Pattern Recognltlon Letters",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "JAIR",
+    "full": "Journal Of Artificial Intelligence Research",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "CVIU",
+    "full": "Computer Vision and Image Understanding",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "EAAI",
+    "full": "Engineering Applications Of Artificial Intelligence",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "International Journal Of Neural Systems",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "Neurocomputing",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "Evolutionary Computation",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "Computational Linguistics",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "Machine Learning",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "AIM",
+    "full": "Artificial Intelligence in Medicine",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "Image and Vision Computing",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "Computer Speech and Language",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "Journal Of Automated Reasoning",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "IJAR",
+    "full": "International Journal Of Approximate Reasoning",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "AAMAS",
+    "full": "Autonomous Agents and Multi-Agent Systems",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "IJIS",
+    "full": "International Journal Of Intelligent Systems",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TG",
+    "full": "IEEE Transactions on Games",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "JSLHR",
+    "full": "Journal Of Speech, Language, and Hearing Research",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "Neural Computation",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "Applied Intelligence",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TACL",
+    "full": "Transactions of the Association for Computational Linguistics",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "智能系统学报",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "中文信息学报",
+    "category": "AI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "CVPR",
+    "full": "IEEE Conference on Computer Vision and Pattern Recognition",
+    "category": "AI",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "ICCV",
+    "full": "International Conference on Computer Vision",
+    "category": "AI",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "ICML",
+    "full": "International Conference on Machine Learning",
+    "category": "AI",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "ACL",
+    "full": "Annual Meeting of the Association for Computational Linguistics",
+    "category": "AI",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "ECCV",
+    "full": "European Conference on Computer Vision",
+    "category": "AI",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "COLT",
+    "full": "Annual Conference on Computational Learning Theory",
+    "category": "AI",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "NeurIPS",
+    "full": "Annual Conference on Neural Information Processing Systems",
+    "category": "AI",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "AAAI",
+    "full": "AAAI Conference on Artificial Intelligence",
+    "category": "AI",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "EMNLP",
+    "full": "Conference on Empirical Methods in Natural Language Processing",
+    "category": "AI",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "ICRA",
+    "full": "IEEE International Conference on Robotics and Automation",
+    "category": "AI",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "ICLR",
+    "full": "International Conference on Learning Representations",
+    "category": "AI",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "RSS",
+    "full": "Robotics: Science and Systems • A Robotics Conference",
+    "category": "AI",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "BMVC",
+    "full": "British Machine Vision Conference",
+    "category": "AI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "AISTATS",
+    "full": "Artificial Intelligence and Statistics",
+    "category": "AI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "NAACL",
+    "full": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics",
+    "category": "AI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "IJCAI",
+    "full": "International Joint Conference on Artificial Intelligence",
+    "category": "AI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "AAMAS",
+    "full": "International Joint Conference on Autonomous Agents and Multi-agent Systems",
+    "category": "AI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICAPS",
+    "full": "International Conference on Automated Planning and Scheduling",
+    "category": "AI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICB",
+    "full": "International Joint Conference on Biometrics",
+    "category": "AI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "GECCO",
+    "full": "Genetic and Evolutionary Computation Conference",
+    "category": "AI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICPR",
+    "full": "International Conference on Pattern Recognition",
+    "category": "AI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "FG",
+    "full": "International Conference on Automatic Face and Gesture Recognition",
+    "category": "AI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICDAR",
+    "full": "International Conference on Document Analysis and Recognition",
+    "category": "AI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "IROS",
+    "full": "IEEE\\RSJ International Conference on Intelligent Robots and Systems",
+    "category": "AI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "COLING",
+    "full": "International Conference on Computational Linguistics",
+    "category": "AI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "IJCNN",
+    "full": "International Joint Conference on Neural Networks",
+    "category": "AI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "UAI",
+    "full": "International Conference on Uncertainty in Artificial Intelligence",
+    "category": "AI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ALT",
+    "full": "International Conference on Algorithmic Learning Theory",
+    "category": "AI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "RecSys",
+    "full": "Conference on Recommender Systems",
+    "category": "AI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "TIP",
+    "full": "IEEE Transactions on Image Processing",
+    "category": "CG",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TOG",
+    "full": "ACM Transactions on Graphics",
+    "category": "CG",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TMM",
+    "full": "IEEE Transactions on Multimedia",
+    "category": "CG",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TVCG",
+    "full": "IEEE Transactions on Visualization and Computer Graphics",
+    "category": "CG",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "CAD",
+    "full": "Computer-Aided Design",
+    "category": "CG",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "",
+    "full": "Signal Processing",
+    "category": "CG",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TCSVT",
+    "full": "IEEE Transactions on Circuits and Systems for Video Technology",
+    "category": "CG",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "SilMS",
+    "full": "SIAM Journal on Imaging Sciences",
+    "category": "CG",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "CG",
+    "full": "Computers & Graphics",
+    "category": "CG",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "SPL",
+    "full": "IEEE Signal Processing Letters",
+    "category": "CG",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "CGF",
+    "full": "Computer Graphics Forum",
+    "category": "CG",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "SPECOM",
+    "full": "Speech Communication",
+    "category": "CG",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "CAGD",
+    "full": "Computer Aided Geometric Design",
+    "category": "CG",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "计算机辅助设计与图形学学报",
+    "category": "CG",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "中国图像图形学报",
+    "category": "CG",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "图学学报",
+    "category": "CG",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "SIGGRAPH",
+    "full": "ACM SIGGRAPH Annual Conference",
+    "category": "CG",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "IEEE VIS",
+    "full": "IEEE Visualization Conference",
+    "category": "CG",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "ACM MM",
+    "full": "ACM International Conference on Multimedia",
+    "category": "CG",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "VR",
+    "full": "IEEE Virtual Reality",
+    "category": "CG",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "SPM",
+    "full": "Symposium on Solid and Physical Modeling",
+    "category": "CG",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "EGSR",
+    "full": "Eurographics Symposium on Rendering",
+    "category": "CG",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ISMAR",
+    "full": "International Symposium on Mixed and Augmented Reality",
+    "category": "CG",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "EG",
+    "full": "Eurographics",
+    "category": "CG",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "SGP",
+    "full": "Eurographics Symposium on Geometry Processing",
+    "category": "CG",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "SCA",
+    "full": "ACM/Eurographics Symposium on Computer Animation",
+    "category": "CG",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "EuroVis",
+    "full": "Eurographics Conference on Visualization",
+    "category": "CG",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICASSP",
+    "full": "IEEE International Conference on Acoustics, Speech and SP",
+    "category": "CG",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICMR",
+    "full": "ACM SIGMM International Conference on Multimedia Retrieval",
+    "category": "CG",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICIP",
+    "full": "International Conference on Image Processing",
+    "category": "CG",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "SI3D",
+    "full": "ACM Symposium on Interactive 3D Graphics",
+    "category": "CG",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "PacificVis",
+    "full": "IEEE Pacific Visualization Symposium",
+    "category": "CG",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "PG",
+    "full": "Pacific Graphics: The Pacific Conference on Computer Graphics and Applications",
+    "category": "CG",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "DCC",
+    "full": "Data Compression Conference",
+    "category": "CG",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "IJHCS",
+    "full": "International Journal of Human Computer Studies",
+    "category": "HI",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TOCHI",
+    "full": "ACM Transactions on Computer-Human Interaction",
+    "category": "HI",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "UMUAI",
+    "full": "User Modeling and User-Adapted Interaction",
+    "category": "HI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "IEEE Transactions on Human-Machine Systems",
+    "category": "HI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "HCI",
+    "full": "Human Computer Interaction",
+    "category": "HI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "PMC",
+    "full": "Pervasive and Mobile Computing",
+    "category": "HI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "IJHCI",
+    "full": "International Journal of Human-Computer Interaction",
+    "category": "HI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "BIT",
+    "full": "Behaviour & Information Technology",
+    "category": "HI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "CSCW",
+    "full": "Computer Supported Cooperative Work",
+    "category": "HI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "IWC",
+    "full": "Interacting with Computers",
+    "category": "HI",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "CSCW",
+    "full": "ACM Conference on Computer Supported Cooperative Work and Social Computing",
+    "category": "HI",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "UbiComp",
+    "full": "ACM International Conference on Ubiquitous Computing",
+    "category": "HI",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "UIST",
+    "full": "ACM Symposium on User Interface Software and Technology",
+    "category": "HI",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "CHI",
+    "full": "ACM Conference on Human Factors in Computing Systems",
+    "category": "HI",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "PERCOM",
+    "full": "IEEE International Conference on Pervasive Computing and Communications",
+    "category": "HI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "IUI",
+    "full": "ACM International Conference on Intelligent User Interfaces",
+    "category": "HI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "MobileHCI",
+    "full": "International Conference on Human Computer Interaction with Mobile Devices and Services",
+    "category": "HI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "DIS",
+    "full": "ACM Conference on Designing Interactive Systems",
+    "category": "HI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "ICMI",
+    "full": "ACM International Conference on Multimodal Interaction",
+    "category": "HI",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "JACM",
+    "full": "Journal of the ACM",
+    "category": "MX",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "Proc. IEEE",
+    "full": "Proceedings of the IEEE",
+    "category": "MX",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "",
+    "full": "Science China",
+    "category": "MX",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "",
+    "full": "中国科学",
+    "category": "MX",
+    "type": "journal",
+    "level": "A"
+  },
+  {
+    "name": "TMI",
+    "full": "IEEE Transactions on Medical Imaging",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "Briefings in Bioinformatics",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TITS",
+    "full": "IEEE Transactions on Intelligent Transportation Systems",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TGARS",
+    "full": "IEEE Transactions on Geoscience and Remote Sensing",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TASAE",
+    "full": "IEEE Transactions on Automation Science and Engineering",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "Bioinformatics",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "JAMIA",
+    "full": "Journal of the American Medical Informatics Association",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "JBHI",
+    "full": "IEEE Journal of Biomedical and Health Informatics",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TBD",
+    "full": "IEEE Transactions on Big Data",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "BMC Bioinformatics",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "GRSL",
+    "full": "IEEE Geoscience and Remote Sensing Letters",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "TCBB",
+    "full": "IEEE-ACM Transactions on Computational Biology and Bioinformatics",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "JCST",
+    "full": "Journal of Computer Science and Technology",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "Tsinghua Science and Technology",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "计算机学报",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "计算机研究与发展",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "电子学报",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "自动化学报",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "系统仿真学报",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "",
+    "full": "清华大学学报(自然科学版)",
+    "category": "MX",
+    "type": "journal",
+    "level": "B"
+  },
+  {
+    "name": "RECOMB",
+    "full": "International Conference on Research in Computational Molecular Biology",
+    "category": "MX",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "ISMB",
+    "full": "International conference on Intelligent Systems for Molecular Biology",
+    "category": "MX",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "WWW",
+    "full": "International World Wide Web Conferences",
+    "category": "MX",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "EC",
+    "full": "ACM Conference on Economics and Computation",
+    "category": "MX",
+    "type": "conference",
+    "level": "A"
+  },
+  {
+    "name": "HSCC",
+    "full": "International Conference on Hybrid Systems: Computation and Control",
+    "category": "MX",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "MICCAI",
+    "full": "International Conference on Medical Image Computing and Computer Assisted Intervention",
+    "category": "MX",
+    "type": "conference",
+    "level": "B"
+  },
+  {
+    "name": "BPM",
+    "full": "International Conference on Business Process Management",
+    "category": "MX",
+    "type": "conference",
+    "level": "B"
+  }
+]

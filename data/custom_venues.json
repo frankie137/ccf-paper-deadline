@@ -1,0 +1,551 @@
+{
+  "topic_definitions": [
+    { "id": "audio", "label": "音频 / 语音", "short": "音频/语音", "group": "focus" },
+    { "id": "multimodal", "label": "多模态", "short": "多模态", "group": "focus" },
+    { "id": "nlp", "label": "NLP / 语言", "short": "NLP", "group": "focus" },
+    { "id": "cv", "label": "CV / 视觉", "short": "CV", "group": "focus" },
+    { "id": "ml", "label": "ML / 机器学习", "short": "ML", "group": "focus" },
+    { "id": "ai", "label": "AI 综合 / 机器人", "short": "AI综合", "group": "focus" },
+    { "id": "multimedia", "label": "多媒体 / 图形学", "short": "多媒体", "group": "more" },
+    { "id": "dm", "label": "数据挖掘 / 检索", "short": "数据/检索", "group": "more" },
+    { "id": "systems", "label": "体系结构 / 网络 / 软工", "short": "系统/网络", "group": "more" },
+    { "id": "security", "label": "网络与信息安全", "short": "安全", "group": "more" },
+    { "id": "hci", "label": "人机交互 / 普适计算", "short": "HCI", "group": "more" },
+    { "id": "theory", "label": "理论 / 交叉新兴", "short": "理论/交叉", "group": "more" }
+  ],
+  "conference_overrides": {
+    "INTERSPEECH": {
+      "topics": ["audio", "nlp"],
+      "is_audio_core": true,
+      "ccf": "B",
+      "thcpl": "N",
+      "note": "语音/音频第一本命旗舰会 · CCF B（清华 2019 未收录）"
+    },
+    "ICASSP": {
+      "topics": ["audio", "multimodal", "multimedia"],
+      "is_audio_core": true,
+      "ccf": "B",
+      "thcpl": "B",
+      "note": "声学/语音/音乐/信号处理双 B 旗舰 · 录用基数大"
+    },
+    "ACM MM": {
+      "topics": ["audio", "multimodal", "multimedia"],
+      "is_audio_core": true,
+      "ccf": "A",
+      "thcpl": "A",
+      "note": "音频/音乐/音视频跨模态最对口的双 A 顶会"
+    },
+    "ICME": {
+      "topics": ["audio", "multimodal", "multimedia"],
+      "is_audio_core": true,
+      "ccf": "B",
+      "thcpl": "N",
+      "note": "IEEE 多媒体旗舰，收大量音频/语音/音视频论文"
+    },
+    "ICMR": {
+      "topics": ["audio", "multimodal", "multimedia", "dm"],
+      "ccf": "B",
+      "thcpl": "B",
+      "note": "多媒体与跨模态检索双 B 会议"
+    },
+    "SLT": {
+      "topics": ["audio", "nlp"],
+      "is_audio_core": true,
+      "ccf": "C",
+      "thcpl": "N",
+      "note": "IEEE 口语技术 Workshop（偶数年举办）"
+    },
+    "NCMMSC": {
+      "topics": ["audio", "nlp"],
+      "is_audio_core": true,
+      "ccf": "C",
+      "thcpl": "N",
+      "note": "CCF 第七版新增 C 类 · 全国人机语音通讯学术会议"
+    },
+    "EUSIPCO": {
+      "topics": ["audio", "multimedia"],
+      "is_audio_core": true,
+      "ccf": "N",
+      "thcpl": "N",
+      "note": "欧洲信号处理大会（音频/声学活跃，CCF/清华未收录）"
+    },
+    "ICLR": {
+      "topics": ["audio", "multimodal", "ml", "ai"],
+      "ccf": "A",
+      "thcpl": "A",
+      "note": "CCF 第七版新晋空降 A 类 · 音频生成 / Codec / Audio LLM 核心 A 会"
+    },
+    "ICML": {
+      "topics": ["audio", "multimodal", "ml", "ai"],
+      "ccf": "A",
+      "thcpl": "A",
+      "note": "机器学习双 A 顶会 · 扩散/流匹配音频生成与大模型方法友好"
+    },
+    "NeurIPS": {
+      "topics": ["audio", "multimodal", "ml", "ai"],
+      "ccf": "A",
+      "thcpl": "A",
+      "note": "机器学习双 A 顶会 · 全方向音频 AI 与 Datasets Track 友好"
+    },
+    "AAAI": {
+      "topics": ["audio", "multimodal", "ai", "ml"],
+      "ccf": "A",
+      "thcpl": "A",
+      "note": "双 A 综合顶会 · 设专门 Speech & Audio / Multimodal 方向"
+    },
+    "ACL": {
+      "topics": ["audio", "multimodal", "nlp"],
+      "ccf": "A",
+      "thcpl": "A",
+      "is_arr": true,
+      "note": "NLP 双 A 顶会 · 经 ARR 滚动审稿，Speech LLM / 口语理解热门"
+    },
+    "EMNLP": {
+      "topics": ["audio", "multimodal", "nlp"],
+      "ccf": "B",
+      "thcpl": "A",
+      "is_arr": true,
+      "note": "清华 2019 认定为 A 类（CCF B）· 经 ARR 审稿，语音大模型友好"
+    },
+    "NAACL": {
+      "topics": ["nlp", "multimodal"],
+      "ccf": "B",
+      "thcpl": "B",
+      "is_arr": true,
+      "note": "ACL 北美分会双 B · 经 ARR 滚动审稿（注意区分 Submission 与 Commit DDL）"
+    },
+    "COLING": {
+      "topics": ["nlp"],
+      "ccf": "B",
+      "thcpl": "B",
+      "is_arr": true,
+      "note": "计算语言学双 B · 经 ARR 滚动审稿"
+    },
+    "EACL": {
+      "topics": ["nlp"],
+      "ccf": "N",
+      "thcpl": "N",
+      "is_arr": true,
+      "note": "ACL 欧洲分会 · 经 ARR 审稿（CCF/清华未收录）"
+    },
+    "COLM": {
+      "topics": ["nlp", "ml"],
+      "ccf": "N",
+      "thcpl": "N",
+      "note": "大模型新兴强会（CCF/清华暂未收录）"
+    },
+    "CVPR": {
+      "topics": ["cv", "multimodal"],
+      "ccf": "A",
+      "thcpl": "A",
+      "note": "视觉双 A 顶会 · 音视频联合 / Talking Head / 声源定位方向可投"
+    },
+    "ICCV": {
+      "topics": ["cv", "multimodal"],
+      "ccf": "A",
+      "thcpl": "A",
+      "note": "视觉双 A 顶会（奇数年办）· 音视频多模态友好"
+    },
+    "ECCV": {
+      "topics": ["cv", "multimodal"],
+      "ccf": "B",
+      "thcpl": "A",
+      "note": "清华 2019 认定为 A 类（CCF B，偶数年办）· 音视频多模态友好"
+    },
+    "IJCAI": {
+      "topics": ["ai", "ml", "multimodal"],
+      "ccf": "B",
+      "thcpl": "B",
+      "note": "注意：CCF 第七版已由 A 降为 B 类（与清华 2019 一致）"
+    },
+    "AISTATS": {
+      "topics": ["ml"],
+      "ccf": "C",
+      "thcpl": "B",
+      "note": "清华 2019 认定为 B 类（CCF C）· 统计机器学习"
+    },
+    "UAI": {
+      "topics": ["ml", "ai"],
+      "ccf": "B",
+      "thcpl": "B",
+      "note": "概率图模型与不确定性机器学习双 B"
+    },
+    "COLT": {
+      "topics": ["ml", "theory"],
+      "ccf": "B",
+      "thcpl": "A",
+      "note": "清华 2019 认定为 A 类（CCF B）· 学习理论顶会"
+    },
+    "ECAI": {
+      "topics": ["ai", "ml"],
+      "ccf": "B",
+      "thcpl": "N",
+      "note": "欧洲人工智能大会 CCF B"
+    },
+    "ICRA": {
+      "topics": ["ai", "cv"],
+      "ccf": "B",
+      "thcpl": "A",
+      "note": "清华 2019 认定为 A 类（CCF B）· 机器人顶会"
+    },
+    "IROS": {
+      "topics": ["ai", "cv"],
+      "ccf": "C",
+      "thcpl": "B",
+      "note": "清华 2019 认定为 B 类（CCF C）· 智能机器人顶会"
+    },
+    "RSS": {
+      "topics": ["ai", "ml"],
+      "ccf": "N",
+      "thcpl": "A",
+      "note": "清华 2019 认定为 A 类（CCF 未收录）· 机器人顶会"
+    },
+    "SIGIR": {
+      "topics": ["dm", "nlp", "multimodal"],
+      "ccf": "A",
+      "thcpl": "A",
+      "note": "信息检索双 A · 音频/多模态检索与推荐友好"
+    },
+    "WWW": {
+      "topics": ["dm", "multimodal", "theory"],
+      "ccf": "A",
+      "thcpl": "A",
+      "note": "Web 与多模态推荐/内容理解双 A"
+    },
+    "KDD": {
+      "topics": ["dm", "ml"],
+      "ccf": "A",
+      "thcpl": "A",
+      "note": "数据挖掘双 A 顶会"
+    },
+    "ACM SIGGRAPH": {
+      "topics": ["cv", "multimedia"],
+      "ccf": "A",
+      "thcpl": "A",
+      "note": "图形学双 A 顶会 · 含空间音频/声场渲染方向"
+    },
+    "WACV": { "topics": ["cv", "multimodal"] },
+    "ACCV": { "topics": ["cv"] },
+    "BMVC": { "topics": ["cv"], "note": "清华 2019 认定为 B 类（CCF C）" },
+    "3DV": { "topics": ["cv", "multimedia"] },
+    "CoNLL": { "topics": ["nlp"] },
+    "NLPCC": { "topics": ["nlp"] },
+    "IJCNLP": { "topics": ["nlp"] },
+    "AAMAS": { "topics": ["ai"] },
+    "KR": { "topics": ["ai"] },
+    "ACML": { "topics": ["ml"] },
+    "ALT": { "topics": ["ml", "theory"] },
+    "IJCNN": { "topics": ["ml", "ai"] },
+    "MMM": { "topics": ["multimedia", "multimodal"] },
+    "MMAsia": { "topics": ["multimedia", "multimodal"] },
+    "NOSSDAV": { "topics": ["multimedia", "systems"] },
+    "IH&MMSec": { "topics": ["security", "multimedia", "audio"] },
+    "CHI": { "topics": ["hci", "multimodal"] },
+    "UbiComp": { "topics": ["hci", "audio"] }
+  },
+  "extra_conferences": [
+    {
+      "id": "asru",
+      "title": "ASRU",
+      "description": "IEEE Automatic Speech Recognition and Understanding Workshop",
+      "sub": "CG",
+      "topics": ["audio", "nlp"],
+      "is_audio_core": true,
+      "rank": { "ccf": "C", "thcpl": "N", "core": "N" },
+      "dblp": "asru",
+      "note": "IEEE 语音识别与理解核心 Workshop（奇数年办，CCF 第七版 C 类）",
+      "confs": [
+        {
+          "year": 2027,
+          "id": "asru27",
+          "link": "https://signalprocessingsociety.org/events",
+          "timeline": [
+            { "deadline": "TBD", "comment": "奇数年举办，通常 6~7 月截稿" }
+          ],
+          "timezone": "AoE",
+          "date": "December 2027 (TBD)",
+          "place": "TBD"
+        }
+      ]
+    },
+    {
+      "id": "waspaa",
+      "title": "WASPAA",
+      "description": "IEEE Workshop on Applications of Signal Processing to Audio and Acoustics",
+      "sub": "CG",
+      "topics": ["audio", "multimedia"],
+      "is_audio_core": true,
+      "rank": { "ccf": "N", "thcpl": "N", "core": "N" },
+      "dblp": "waspaa",
+      "note": "声学/音频增强/空间音频国际顶会（奇数年办 · CCF/清华均未收录，注意考核口径）",
+      "confs": [
+        {
+          "year": 2027,
+          "id": "waspaa27",
+          "link": "https://waspaa.com/",
+          "timeline": [
+            {
+              "deadline": "2027-04-21 23:59:59",
+              "decision_deadline": "2027-07-02 23:59:59",
+              "comment": "Regular paper submission"
+            }
+          ],
+          "timezone": "AoE",
+          "date": "September 19-22, 2027",
+          "place": "Levi, Finland"
+        }
+      ]
+    },
+    {
+      "id": "ismir",
+      "title": "ISMIR",
+      "description": "International Society for Music Information Retrieval Conference",
+      "sub": "CG",
+      "topics": ["audio", "multimodal", "multimedia"],
+      "is_audio_core": true,
+      "rank": { "ccf": "N", "thcpl": "N", "core": "N" },
+      "dblp": "ismir",
+      "note": "音乐信息检索 / 音乐 AI 国际绝对顶会（CCF/清华均未收录，注意考核口径）",
+      "confs": [
+        {
+          "year": 2027,
+          "id": "ismir27",
+          "link": "https://ismir.net/",
+          "timeline": [
+            { "deadline": "TBD", "comment": "通常每年 4~5 月截稿" }
+          ],
+          "timezone": "AoE",
+          "date": "September 6-10, 2027",
+          "place": "London, United Kingdom"
+        }
+      ]
+    },
+    {
+      "id": "dcase",
+      "title": "DCASE",
+      "description": "Workshop on Detection and Classification of Acoustic Scenes and Events",
+      "sub": "CG",
+      "topics": ["audio", "ai"],
+      "is_audio_core": true,
+      "rank": { "ccf": "N", "thcpl": "N", "core": "N" },
+      "dblp": "dcase",
+      "note": "声学场景与声音事件检测顶会（CCF/清华均未收录，注意考核口径）",
+      "confs": [
+        {
+          "year": 2027,
+          "id": "dcase27",
+          "link": "https://dcase.community/",
+          "timeline": [
+            { "deadline": "TBD", "comment": "通常 6 月 Challenge、7 月 Workshop 论文截稿" }
+          ],
+          "timezone": "AoE",
+          "date": "Autumn 2027 (TBD)",
+          "place": "TBD"
+        }
+      ]
+    },
+    {
+      "id": "odyssey",
+      "title": "Odyssey",
+      "description": "The Speaker and Language Recognition Workshop",
+      "sub": "CG",
+      "topics": ["audio"],
+      "is_audio_core": true,
+      "rank": { "ccf": "N", "thcpl": "N", "core": "N" },
+      "dblp": "odyssey",
+      "note": "说话人识别与语种识别顶会（偶数年办 · CCF/清华均未收录）",
+      "confs": [
+        {
+          "year": 2028,
+          "id": "odyssey28",
+          "link": "https://www.odyssey2026.org/",
+          "timeline": [
+            { "deadline": "TBD", "comment": "偶数年举办，通常 1~2 月截稿" }
+          ],
+          "timezone": "AoE",
+          "date": "June 2028 (TBD)",
+          "place": "TBD"
+        }
+      ]
+    }
+  ],
+  "journal_overrides": {
+    "TMM": {
+      "topics": ["audio", "multimodal", "multimedia"],
+      "is_audio_core": true,
+      "ccf": "A",
+      "thcpl": "A",
+      "note": "CCF 第七版由 B 升 A · 双 A 多媒体/音视频/音频顶刊"
+    },
+    "TASLP": {
+      "topics": ["audio", "nlp", "multimodal"],
+      "is_audio_core": true,
+      "ccf": "B",
+      "thcpl": "A",
+      "note": "清华 2019 认定为 A 类（CCF B）· 音频与语音处理领域第一顶刊"
+    },
+    "SPECOM": {
+      "topics": ["audio", "nlp"],
+      "is_audio_core": true,
+      "ccf": "B",
+      "thcpl": "B",
+      "note": "语音通信与语音处理双 B 权威期刊"
+    },
+    "JSLHR": {
+      "topics": ["audio"],
+      "is_audio_core": true,
+      "ccf": "B",
+      "thcpl": "B",
+      "note": "语音、语言与听觉研究双 B 期刊"
+    },
+    "JASA": {
+      "topics": ["audio", "multimedia"],
+      "is_audio_core": true,
+      "ccf": "B",
+      "thcpl": "N",
+      "note": "美国声学学会会刊 · 声学/语音物理与信号处理 CCF B"
+    },
+    "COMPUTER SPEECH & LANGUAGE": {
+      "topics": ["audio", "nlp"],
+      "is_audio_core": true,
+      "ccf": "C",
+      "thcpl": "B",
+      "note": "清华 2019 认定为 B 类（CCF C）· 语音识别/合成/口语处理经典期刊"
+    },
+    "SIGNAL PROCESSING": {
+      "topics": ["audio", "multimedia"],
+      "is_audio_core": true,
+      "ccf": "C",
+      "thcpl": "B",
+      "note": "清华 2019 认定为 B 类（CCF C）· 音频/声学信号处理"
+    },
+    "SPL": {
+      "topics": ["audio", "multimedia", "cv"],
+      "is_audio_core": true,
+      "ccf": "C",
+      "thcpl": "B",
+      "note": "清华 2019 认定为 B 类（CCF C）· 音频/语音短文快报，审稿快"
+    },
+    "TOMM": {
+      "topics": ["audio", "multimodal", "multimedia"],
+      "ccf": "B",
+      "thcpl": "B",
+      "note": "ACM 多媒体计算双 B 期刊"
+    },
+    "TPAMI": {
+      "topics": ["cv", "ml", "multimodal", "ai"],
+      "ccf": "A",
+      "thcpl": "A",
+      "note": "模式分析与机器智能双 A 顶刊"
+    },
+    "IJCV": {
+      "topics": ["cv", "multimodal"],
+      "ccf": "A",
+      "thcpl": "A",
+      "note": "计算机视觉双 A 顶刊"
+    },
+    "JMLR": {
+      "topics": ["ml", "ai"],
+      "ccf": "A",
+      "thcpl": "A",
+      "note": "机器学习双 A 顶刊"
+    },
+    "AI": {
+      "topics": ["ai", "ml"],
+      "ccf": "A",
+      "thcpl": "A",
+      "note": "Artificial Intelligence 双 A 顶刊"
+    },
+    "TIP": {
+      "topics": ["cv", "multimedia", "multimodal"],
+      "ccf": "A",
+      "thcpl": "A",
+      "note": "图像处理双 A 顶刊"
+    },
+    "TOG": {
+      "topics": ["multimedia", "cv"],
+      "ccf": "A",
+      "thcpl": "A",
+      "note": "ACM 图形学双 A 顶刊"
+    },
+    "TVCG": {
+      "topics": ["multimedia", "cv", "hci"],
+      "ccf": "A",
+      "thcpl": "A",
+      "note": "可视化与计算机图形学双 A 顶刊"
+    },
+    "TACL": {
+      "topics": ["nlp", "audio"],
+      "ccf": "B",
+      "thcpl": "B",
+      "note": "ACL 旗下旗舰期刊双 B（可经审稿直通 ACL/EMNLP 宣讲）"
+    },
+    "CL": {
+      "topics": ["nlp"],
+      "ccf": "B",
+      "thcpl": "B",
+      "note": "Computational Linguistics 双 B"
+    },
+    "TNNLS": {
+      "topics": ["ml", "ai", "audio"],
+      "ccf": "B",
+      "thcpl": "B",
+      "note": "神经网络与学习系统双 B，收音频深度学习论文"
+    },
+    "TCSVT": {
+      "topics": ["cv", "multimedia", "multimodal"],
+      "ccf": "B",
+      "thcpl": "B",
+      "note": "视频与多媒体电路系统双 B"
+    },
+    "TAC": {
+      "topics": ["audio", "multimodal", "ai", "hci"],
+      "ccf": "B",
+      "thcpl": "B",
+      "note": "IEEE 情感计算双 B · 语音情感识别与多模态情感热门期刊"
+    },
+    "PR": {
+      "topics": ["cv", "ml", "audio"],
+      "ccf": "B",
+      "thcpl": "B",
+      "note": "Pattern Recognition 双 B"
+    },
+    "CVIU": { "topics": ["cv", "multimodal"] },
+    "JAIR": { "topics": ["ai", "ml"] },
+    "ML": { "topics": ["ml"] },
+    "NN": { "topics": ["ml", "audio"] },
+    "NEUROCOMPUTING": { "topics": ["ml", "cv", "audio"] }
+  },
+  "extra_journals": [
+    {
+      "id": "journal-ieee-spl",
+      "title": "IEEE SPL",
+      "full": "IEEE Signal Processing Letters",
+      "category": "CG",
+      "topics": ["audio", "multimedia", "cv"],
+      "is_audio_core": true,
+      "publisher": "IEEE",
+      "url": "https://signalprocessingsociety.org/publications-resources/ieee-signal-processing-letters",
+      "rank": { "ccf": "N", "thcpl": "N" },
+      "jif": "3.2",
+      "quartile": "Q2",
+      "cas": 2,
+      "note": "音频/语音短文快报（审稿极快，通常 1~2 个月出结果 · CCF/清华未收录，属中科院二区）"
+    },
+    {
+      "id": "journal-ieee-jstsp",
+      "title": "IEEE JSTSP",
+      "full": "IEEE Journal of Selected Topics in Signal Processing",
+      "category": "CG",
+      "topics": ["audio", "multimodal", "multimedia"],
+      "is_audio_core": true,
+      "publisher": "IEEE",
+      "url": "https://signalprocessingsociety.org/publications-resources/ieee-journal-selected-topics-signal-processing",
+      "rank": { "ccf": "N", "thcpl": "N" },
+      "jif": "8.7",
+      "quartile": "Q1",
+      "cas": 1,
+      "note": "信号处理特刊顶刊（常设语音/音乐/音频大模型专刊 · 中科院一区，CCF/清华未收录）"
+    }
+  ]
+}

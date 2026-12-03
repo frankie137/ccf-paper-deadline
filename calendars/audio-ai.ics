@@ -1,0 +1,305 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CCF-THCPL Academic Deadlines//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:音频/多模态/AI 会议截稿 (CCF∪清华)
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:conf-ai-naacl-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261224T105959Z
+DTEND:20261224T115959Z
+SUMMARY:[B] NAACL 2027 截稿
+DESCRIPTION:The Annual Conference of the North American Chapter of the Asso
+ ciation for Computational Linguistics\n综合评级: B (CCF第七版: B / 
+ 清华2019: B)\n轮次说明: NAACL commitment after ARR meta-reviews\; re
+ viewed papers only\n备注: ACL 北美分会双 B · 经 ARR 滚动审稿
+ （注意区分 Submission 与 Commit DDL）\n会议日期: June 1-5\, 202
+ 7\n地点: San Francisco\, California\, USA\n官网: https://2027.naacl.or
+ g/
+LOCATION:San Francisco\, California\, USA
+URL:https://2027.naacl.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NAACL 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NAACL 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-icme-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20261231T105959Z
+DTEND:20261231T115959Z
+SUMMARY:[B] ICME 2027 截稿
+DESCRIPTION:The IEEE International Conference on Multimedia & Expo\n综合
+ 评级: B (CCF第七版: B / 清华2019: N)\n备注: IEEE 多媒体旗舰
+ ，收大量音频/语音/音视频论文\n会议日期: July 13-17\, 2027
+ \n地点: Xiamen\, China\n官网: https://2027.ieeeicme.org/
+LOCATION:Xiamen\, China
+URL:https://2027.ieeeicme.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICME 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICME 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-acl-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270105T105959Z
+DTEND:20270105T115959Z
+SUMMARY:[A] ACL 2027 截稿
+DESCRIPTION:Annual Meeting of the Association for Computational Linguistics
+ \n综合评级: A (CCF第七版: A / 清华2019: A)\n轮次说明: ARR Sub
+ mission\n备注: NLP 双 A 顶会 · 经 ARR 滚动审稿，Speech LLM / 
+ 口语理解热门\n会议日期: August 20-22\, 2027\n地点: Kyoto\, Jap
+ an\n官网: https://2027.aclweb.org/
+LOCATION:Kyoto\, Japan
+URL:https://2027.aclweb.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACL 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACL 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-ijcai-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270112T105959Z
+DTEND:20270112T115959Z
+SUMMARY:[B] IJCAI 2027 截稿
+DESCRIPTION:International Joint Conference on Artificial Intelligence\n综
+ 合评级: B (CCF第七版: B / 清华2019: B)\n轮次说明: Separate sat
+ ellite event: August 15-17\, 2027\, Hengqin\, China\n备注: 注意：CCF 
+ 第七版已由 A 降为 B 类（与清华 2019 一致）\n会议日期: A
+ ugust 7-13\, 2027\n地点: Kyoto\, Japan\n官网: https://2027.ijcai.org/
+LOCATION:Kyoto\, Japan
+URL:https://2027.ijcai.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IJCAI 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IJCAI 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-ijcai-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270105T105959Z
+DTEND:20270105T115959Z
+SUMMARY:[B] IJCAI 2027 摘要截止 (Abstract)
+DESCRIPTION:International Joint Conference on Artificial Intelligence\n综
+ 合评级: B (CCF第七版: B / 清华2019: B)\n轮次说明: Separate sat
+ ellite event: August 15-17\, 2027\, Hengqin\, China\n备注: 注意：CCF 
+ 第七版已由 A 降为 B 类（与清华 2019 一致）\n会议日期: A
+ ugust 7-13\, 2027\n地点: Kyoto\, Japan\n官网: https://2027.ijcai.org/
+URL:https://2027.ijcai.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IJCAI 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-db-sigir-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270122T105959Z
+DTEND:20270122T115959Z
+SUMMARY:[A] SIGIR 2027 截稿
+DESCRIPTION:International Conference on Research on Development in Informat
+ ion Retrieval\n综合评级: A (CCF第七版: A / 清华2019: A)\n备注: 
+ 信息检索双 A · 音频/多模态检索与推荐友好\n会议日期: 
+ July 20-22\, 2027\n地点: San Jose\, California\, USA\n官网: https://si
+ gir2027.org/
+LOCATION:San Jose\, California\, USA
+URL:https://sigir2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SIGIR 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SIGIR 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-db-sigir-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270115T105959Z
+DTEND:20270115T115959Z
+SUMMARY:[A] SIGIR 2027 摘要截止 (Abstract)
+DESCRIPTION:International Conference on Research on Development in Informat
+ ion Retrieval\n综合评级: A (CCF第七版: A / 清华2019: A)\n备注: 
+ 信息检索双 A · 音频/多模态检索与推荐友好\n会议日期: 
+ July 20-22\, 2027\n地点: San Jose\, California\, USA\n官网: https://si
+ gir2027.org/
+URL:https://sigir2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SIGIR 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-icml-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270123T105959Z
+DTEND:20270123T115959Z
+SUMMARY:[A] ICML 2027 截稿
+DESCRIPTION:International Conference on Machine Learning\n综合评级: A (
+ CCF第七版: A / 清华2019: A)\n备注: 机器学习双 A 顶会 · 扩
+ 散/流匹配音频生成与大模型方法友好\n会议日期: August 2-
+ 4\, 2027\n地点: Riocentro\, Rio de Janeiro\, Brazil\n官网: https://icm
+ l.cc/Conferences/2027
+LOCATION:Riocentro\, Rio de Janeiro\, Brazil
+URL:https://icml.cc/Conferences/2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICML 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICML 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-ai-icml-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270115T105959Z
+DTEND:20270115T115959Z
+SUMMARY:[A] ICML 2027 摘要截止 (Abstract)
+DESCRIPTION:International Conference on Machine Learning\n综合评级: A (
+ CCF第七版: A / 清华2019: A)\n备注: 机器学习双 A 顶会 · 扩
+ 散/流匹配音频生成与大模型方法友好\n会议日期: August 2-
+ 4\, 2027\n地点: Riocentro\, Rio de Janeiro\, Brazil\n官网: https://icm
+ l.cc/Conferences/2027
+URL:https://icml.cc/Conferences/2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICML 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-icmr-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270201T105959Z
+DTEND:20270201T115959Z
+SUMMARY:[B] ICMR 2027 截稿
+DESCRIPTION:ACM SIGMM International Conference on Multimedia Retrieval\n综
+ 合评级: B (CCF第七版: B / 清华2019: B)\n备注: 多媒体与跨模
+ 态检索双 B 会议\n会议日期: June 7-10\, 2027\n地点: Singapore\n
+ 官网: https://www.icmr2027.org/
+LOCATION:Singapore
+URL:https://www.icmr2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICMR 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICMR 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-eusipco-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270207T105959Z
+DTEND:20270207T115959Z
+SUMMARY:[专会] EUSIPCO 2027 截稿
+DESCRIPTION:European Signal Processing Conference\n综合评级: 无 (CCF
+ 第七版: N / 清华2019: N)\n备注: 欧洲信号处理大会（音频/
+ 声学活跃，CCF/清华未收录）\n会议日期: August 30 - September
+  3\, 2027\n地点: Darmstadt\, Germany\n官网: https://eusipco2027.de/
+LOCATION:Darmstadt\, Germany
+URL:https://eusipco2027.de/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EUSIPCO 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EUSIPCO 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-interspeech-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270210T105959Z
+DTEND:20270210T115959Z
+SUMMARY:[B] InterSpeech 2027 截稿
+DESCRIPTION:Conference of the International Speech Communication Associatio
+ n\n综合评级: B (CCF第七版: B / 清华2019: N)\n轮次说明: Regula
+ r papers\; rebuttal April 13-20. Date-only milestones use AoE end-of-day c
+ onvention\, converted to UTC.\n备注: 语音/音频第一本命旗舰会 
+ · CCF B（清华 2019 未收录）\n会议日期: August 29 - September 2
+ \, 2027\n地点: São Paulo\, Brazil\n官网: https://interspeech2027.org/
+LOCATION:São Paulo\, Brazil
+URL:https://interspeech2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:InterSpeech 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:InterSpeech 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:waspaa-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T115516Z
+DTSTART:20270422T105959Z
+DTEND:20270422T115959Z
+SUMMARY:[专会] WASPAA 2027 截稿
+DESCRIPTION:IEEE Workshop on Applications of Signal Processing to Audio and
+  Acoustics\n综合评级: 无 (CCF第七版: N / 清华2019: N)\n轮次说
+ 明: Regular paper submission\n备注: 声学/音频增强/空间音频国
+ 际顶会（奇数年办 · CCF/清华均未收录，注意考核口径）
+ \n会议日期: September 19-22\, 2027\n地点: Levi\, Finland\n官网: ht
+ tps://waspaa.com/
+LOCATION:Levi\, Finland
+URL:https://waspaa.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WASPAA 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WASPAA 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

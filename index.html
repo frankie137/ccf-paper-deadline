@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="个人学术会议截稿与期刊评级追踪：CCF 第七版 ∪ 清华 2019 自动取高，支持音频/多模态/NLP/CV/ML 细分筛选、星标收藏与一键 iCloud 日历同步。" />
+  <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>PaperDDL · CCF第七版 ∪ 清华2019 学术截稿</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2318181B'/%3E%3Cpath d='M18 20h28v6H18zm0 11h20v6H18zm0 11h14v6H18z' fill='%23FAF9F6'/%3E%3Ccircle cx='46' cy='45' r='6' fill='%23DC2626'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h11M4 18h8" />
+            <circle cx="18" cy="17" r="3" fill="currentColor" stroke="none" class="brand-dot" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">PaperDDL</span>
+          <span class="brand-sub">CCF 七版 ∪ 清华 2019</span>
+        </div>
+      </div>
+
+      <nav class="kind-tabs" role="tablist" aria-label="类型切换">
+        <button type="button" role="tab" class="kind-tab active" data-kind="conference" aria-selected="true">
+          会议 <span class="tab-count" id="count-conf">0</span>
+        </button>
+        <button type="button" role="tab" class="kind-tab" data-kind="journal" aria-selected="false">
+          期刊 <span class="tab-count" id="count-journal">0</span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" class="icon-btn primary-ghost" id="btn-calendar-modal" title="iCloud 日历订阅与导出">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="18" rx="3" />
+            <path d="M16 2v4M8 2v4M3 10h18" />
+          </svg>
+          <span class="btn-text">iCloud 日历</span>
+        </button>
+        <button type="button" class="icon-btn" id="btn-backup-modal" title="星标同步备份与设置">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3" />
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.08a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.08a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+          </svg>
+        </button>
+        <button type="button" class="icon-btn" id="btn-theme" title="切换浅色/深色主题" aria-label="切换主题">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Control Deck -->
+    <section class="control-deck" aria-label="筛选与搜索">
+      <div class="control-row-top">
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="搜索会议/期刊简称、全称或备注，如 INTERSPEECH、TASLP..."
+            autocomplete="off"
+          />
+          <kbd class="search-kbd">/</kbd>
+        </label>
+
+        <div class="rule-segmented" role="group" aria-label="评价体系口径">
+          <button type="button" class="rule-btn active" data-rule="combined" title="CCF 第七版与清华 2019 取较高等级">
+            综合取高
+          </button>
+          <button type="button" class="rule-btn" data-rule="ccf" title="仅按 CCF 第七版 (2026) 评级">
+            CCF 七版
+          </button>
+          <button type="button" class="rule-btn" data-rule="thcpl" title="仅按清华 TH-CPL (2019) 评级">
+            清华 2019
+          </button>
+        </div>
+
+        <button type="button" class="star-filter-btn" id="btn-starred-only" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+          </svg>
+          <span>星标</span>
+          <span class="star-count" id="starred-count">0</span>
+        </button>
+      </div>
+
+      <!-- Topic Chips -->
+      <div class="topics-wrap">
+        <div class="topic-row" id="topic-primary"></div>
+        <div class="topic-row topic-more hidden" id="topic-more"></div>
+      </div>
+
+      <!-- Rank + Sub-options -->
+      <div class="control-row-bottom">
+        <div class="rank-pills" role="group" aria-label="评级筛选">
+          <button type="button" class="rank-pill" data-rank="A">
+            <span class="dot dot-a"></span>A 类
+          </button>
+          <button type="button" class="rank-pill" data-rank="B">
+            <span class="dot dot-b"></span>B 类
+          </button>
+          <button type="button" class="rank-pill" data-rank="C">
+            <span class="dot dot-c"></span>C 类
+          </button>
+          <button type="button" class="rank-pill" data-rank="N">
+            <span class="dot dot-n"></span>领域专会 / 无评级
+          </button>
+        </div>
+
+        <div class="right-controls">
+          <label class="toggle-chip" id="wrap-show-passed">
+            <input type="checkbox" id="chk-show-passed" />
+            <span>含已截稿</span>
+          </label>
+          <label class="toggle-chip">
+            <input type="checkbox" id="chk-pin-starred" checked />
+            <span>星标置顶</span>
+          </label>
+          <select id="sort-select" class="compact-select" aria-label="排序方式">
+            <option value="deadline">按截稿时间</option>
+            <option value="rank">按评级优先</option>
+            <option value="name">按名称排序</option>
+          </select>
+          <button type="button" class="text-reset-btn hidden" id="btn-reset">重置筛选</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Summary Strip -->
+    <div class="summary-bar">
+      <div class="summary-left">
+        <span id="result-summary">正在加载最新数据…</span>
+        <span class="summary-sep">·</span>
+        <span id="tz-indicator" class="tz-badge" title="可在右上角设置中切换时区">北京时间 (UTC+8)</span>
+      </div>
+      <div class="summary-right">
+        <span id="sync-time" class="sync-meta">每日自动同步 ccfddl</span>
+      </div>
+    </div>
+
+    <!-- Venue Feed -->
+    <section class="venue-list" id="venue-list" aria-live="polite">
+      <div class="skeleton-card"></div>
+      <div class="skeleton-card"></div>
+      <div class="skeleton-card"></div>
+    </section>
+
+    <div class="empty-state hidden" id="empty-state">
+      <div class="empty-icon">✦</div>
+      <p class="empty-title">没有匹配当前条件的条目</p>
+      <p class="empty-sub">试试放宽评级、切换领域标签，或勾选「含已截稿」查看往期时间参考。</p>
+      <button type="button" class="btn-solid" id="btn-empty-reset">清空全部筛选</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        数据来源：<a href="https://github.com/ccfddl/ccf-deadlines" target="_blank" rel="noopener">ccfddl/ccf-deadlines</a>（每日同步）
+        · CCF 推荐目录第七版 (2026.03) · 清华大学 TH-CPL (2019.08)
+      </p>
+      <p class="footer-note">截稿时间请以会议官网为准；星标与个人笔记保存在当前浏览器本地，支持 JSON 导入/导出。</p>
+    </div>
+  </footer>
+
+  <!-- Detail & Personal Note Modal -->
+  <div class="modal-backdrop hidden" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <div class="modal-title-row">
+            <h2 id="detail-title"></h2>
+            <span id="detail-rank-badge"></span>
+          </div>
+          <p class="modal-subtitle" id="detail-full"></p>
+        </div>
+        <button type="button" class="modal-close" data-close="detail-modal" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body" id="detail-body"></div>
+      <div class="modal-footer" id="detail-footer"></div>
+    </div>
+  </div>
+
+  <!-- iCloud Calendar Modal -->
+  <div class="modal-backdrop hidden" id="calendar-modal" role="dialog" aria-modal="true" aria-labelledby="cal-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="cal-modal-title">一键添加到 iCloud / Apple 日历</h2>
+          <p class="modal-subtitle">支持单次导入或 webcal 订阅（每日随 GitHub Actions 自动更新）</p>
+        </div>
+        <button type="button" class="modal-close" data-close="calendar-modal" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="cal-section">
+          <h3>方式一：自动同步订阅（推荐 · iPhone / Mac 通用）</h3>
+          <p class="cal-desc">订阅后，iCloud 日历会自动同步最新截稿日期，并自带<strong>提前 7 天 & 提前 1 天</strong>提醒。</p>
+          <div class="cal-feed-list">
+            <div class="cal-feed-item">
+              <div>
+                <div class="cal-feed-name">音频 / 多模态 / AI 核心会议 (A·B 类 + 音频专会)</div>
+                <div class="cal-feed-url" id="feed-url-audio"></div>
+              </div>
+              <div class="cal-feed-actions">
+                <a class="btn-solid btn-sm" id="btn-sub-audio" href="#">一键订阅</a>
+                <button type="button" class="btn-outline btn-sm" data-copy="feed-url-audio">复制链接</button>
+              </div>
+            </div>
+            <div class="cal-feed-item">
+              <div>
+                <div class="cal-feed-name">全部 CS 会议截稿日历 (CCF ∪ 清华)</div>
+                <div class="cal-feed-url" id="feed-url-all"></div>
+              </div>
+              <div class="cal-feed-actions">
+                <a class="btn-solid btn-sm" id="btn-sub-all" href="#">一键订阅</a>
+                <button type="button" class="btn-outline btn-sm" data-copy="feed-url-all">复制链接</button>
+              </div>
+            </div>
+          </div>
+          <p class="cal-tip hidden" id="local-webcal-tip">
+            当前为本地预览环境，部署到 GitHub Pages 后即可通过 <code>webcal://</code> 直接订阅；现在可以先下载 <code>.ics</code> 文件体验导入。
+          </p>
+        </div>
+
+        <div class="cal-section">
+          <h3>方式二：导出当前星标 / 筛选会议 (.ics)</h3>
+          <p class="cal-desc">在 iPhone Safari 或 Mac 上点击下载后，系统会自动弹出 Apple 日历确认导入界面。</p>
+          <div class="cal-export-row">
+            <button type="button" class="btn-solid" id="btn-export-starred-ics">
+              导出已星标会议 (<span id="cal-starred-count">0</span>)
+            </button>
+            <button type="button" class="btn-outline" id="btn-export-filtered-ics">
+              导出当前筛选结果 (.ics)
+            </button>
+          </div>
+        </div>
+
+        <div class="cal-guide">
+          <strong>iPhone 手动订阅步骤：</strong>打开系统「日历」App → 底部点「日历」→ 左下角「添加日历」→「添加订阅日历」→ 粘贴上方链接即可同步至 iCloud。
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Settings & Starred Backup Modal -->
+  <div class="modal-backdrop hidden" id="backup-modal" role="dialog" aria-modal="true" aria-labelledby="backup-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="backup-modal-title">显示设置 & 星标备份</h2>
+          <p class="modal-subtitle">星标与笔记保存在本地浏览器，可导出 JSON 在电脑和手机间同步</p>
+        </div>
+        <button type="button" class="modal-close" data-close="backup-modal" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="cal-section">
+          <h3>显示时区</h3>
+          <div class="tz-options" id="tz-options">
+            <label class="radio-card">
+              <input type="radio" name="tz" value="Asia/Shanghai" />
+              <span><strong>北京时间</strong><small>UTC+8 · 推荐</small></span>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="tz" value="local" />
+              <span><strong>设备本地时区</strong><small id="local-tz-name">自动识别</small></span>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="tz" value="Etc/GMT+12" />
+              <span><strong>AoE</strong><small>UTC-12 · 地球最晚</small></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="cal-section">
+          <h3>星标与笔记备份（电脑 ↔ 手机同步）</h3>
+          <p class="cal-desc">当前已星标 <strong id="backup-star-count">0</strong> 项，已写笔记 <strong id="backup-note-count">0</strong> 条。</p>
+          <div class="cal-export-row">
+            <button type="button" class="btn-solid" id="btn-export-json">导出备份 JSON</button>
+            <button type="button" class="btn-outline" id="btn-import-json">导入备份 JSON</button>
+            <input type="file" id="import-file-input" accept="application/json,.json" hidden />
+          </div>
+          <p class="cal-tip hidden" id="backup-status"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
