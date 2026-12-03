@@ -37,11 +37,12 @@ jobs:
 
       - name: Assemble static site artifact
         run: |
-          mkdir -p _site/data _site/js _site/calendars
-          cp index.html styles.css .nojekyll _site/
+          mkdir -p _site/data _site/js _site/calendars _site/assets
+          cp index.html styles.css manifest.json .nojekyll _site/
           cp data/venues.json _site/data/
           cp js/*.js _site/js/
           cp calendars/*.ics _site/calendars/
+          cp assets/* _site/assets/
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
