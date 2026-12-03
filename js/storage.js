@@ -5,7 +5,7 @@
 const KEYS = {
   STARS: 'paperddl:stars:v1',
   NOTES: 'paperddl:notes:v1',
-  PREFS: 'paperddl:prefs:v1',
+  PREFS: 'paperddl:prefs:v2',
   THEME: 'paperddl:theme:v1',
 };
 
@@ -50,7 +50,7 @@ export function loadPrefs() {
     rule: 'combined',
     topics: [],
     ranks: [],
-    showPassed: false,
+    upcomingOnly: false,
     pinStarred: true,
     starredOnly: false,
     sort: 'deadline',

@@ -98,7 +98,8 @@ function formatCountdown(isoStr) {
   const target = new Date(isoStr).getTime();
   const diffMs = target - Date.now();
   if (diffMs <= 0) {
-    return { text: '本轮已截稿', cls: 'muted', diffMs };
+    const month = new Date(isoStr).getUTCMonth() + 1;
+    return { text: `等下届 · 往期 ${month} 月`, cls: 'muted', diffMs };
   }
   const totalSec = Math.floor(diffMs / 1000);
   const days = Math.floor(totalSec / 86400);
@@ -143,10 +144,10 @@ function getFilteredVenues() {
 
     if (
       state.prefs.kind === 'conference' &&
-      !state.prefs.showPassed &&
+      state.prefs.upcomingOnly &&
       !state.prefs.starredOnly &&
       !query &&
-      v.status === 'passed'
+      v.status !== 'upcoming'
     ) {
       return false;
     }
@@ -245,7 +246,7 @@ function renderTopicPills() {
 
   const counts = new Map();
   for (const v of currentList) {
-    if (state.prefs.kind === 'conference' && !state.prefs.showPassed && v.status === 'passed') continue;
+    if (state.prefs.kind === 'conference' && state.prefs.upcomingOnly && v.status !== 'upcoming') continue;
     for (const t of v.topics || []) {
       counts.set(t, (counts.get(t) || 0) + 1);
     }
@@ -298,7 +299,7 @@ function renderConferenceCard(v, topicMap) {
   const cd = formatCountdown(v.deadline_utc);
   const latestAcc = v.accept_rates?.[0];
   const topicTags = (v.topics || [])
-    .slice(0, 3)
+    .slice(0, 4)
     .map((id) => topicMap.get(id)?.short || id);
 
   const milestones = [];
@@ -390,7 +391,7 @@ function renderJournalCard(v, topicMap) {
   const isStarred = state.stars.has(v.id);
   const personalNote = state.notes[v.id] || '';
   const topicTags = (v.topics || [])
-    .slice(0, 3)
+    .slice(0, 4)
     .map((id) => topicMap.get(id)?.short || id);
 
   return `
@@ -464,8 +465,8 @@ function renderAll() {
   starFilterBtn.setAttribute('aria-pressed', String(Boolean(state.prefs.starredOnly)));
   document.getElementById('starred-count').textContent = String(state.stars.size);
 
-  document.getElementById('wrap-show-passed').classList.toggle('hidden', state.prefs.kind === 'journal');
-  document.getElementById('chk-show-passed').checked = Boolean(state.prefs.showPassed);
+  document.getElementById('wrap-upcoming-only').classList.toggle('hidden', state.prefs.kind === 'journal');
+  document.getElementById('chk-upcoming-only').checked = Boolean(state.prefs.upcomingOnly);
   document.getElementById('chk-pin-starred').checked = Boolean(state.prefs.pinStarred);
 
   const sortSelect = document.getElementById('sort-select');
@@ -818,8 +819,8 @@ function bindEvents() {
   });
 
   // Checkboxes & sort
-  document.getElementById('chk-show-passed').addEventListener('change', (e) => {
-    state.prefs.showPassed = e.target.checked;
+  document.getElementById('chk-upcoming-only').addEventListener('change', (e) => {
+    state.prefs.upcomingOnly = e.target.checked;
     persistAndRender();
   });
   document.getElementById('chk-pin-starred').addEventListener('change', (e) => {

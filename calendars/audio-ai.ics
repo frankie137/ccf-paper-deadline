@@ -8,18 +8,42 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:conf-ai-coling-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T123102Z
+DTSTART:20261224T105959Z
+DTEND:20261224T115959Z
+SUMMARY:[B] COLING 2027 截稿
+DESCRIPTION:International Conference on Computational Linguistics\n综合
+ 评级: B (CCF第七版: B / 清华2019: B)\n轮次说明: Commitment dead
+ line for long research papers reviewed by ARR\n备注: 计算语言学双 
+ B · 口语与多模态语言处理，经 ARR 滚动审稿\n会议日期: 
+ May 9-14 (in-person) and 6-7 (virtual)\, 2027\n地点: Macau SAR\, China /
+  Online\n官网: https://2027.coling-iccl.org/
+LOCATION:Macau SAR\, China / Online
+URL:https://2027.coling-iccl.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:COLING 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:COLING 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:conf-ai-naacl-2027-ddl@ccf-thcpl-deadlines
-DTSTAMP:20261203T115516Z
+DTSTAMP:20261203T123102Z
 DTSTART:20261224T105959Z
 DTEND:20261224T115959Z
 SUMMARY:[B] NAACL 2027 截稿
 DESCRIPTION:The Annual Conference of the North American Chapter of the Asso
  ciation for Computational Linguistics\n综合评级: B (CCF第七版: B / 
  清华2019: B)\n轮次说明: NAACL commitment after ARR meta-reviews\; re
- viewed papers only\n备注: ACL 北美分会双 B · 经 ARR 滚动审稿
- （注意区分 Submission 与 Commit DDL）\n会议日期: June 1-5\, 202
- 7\n地点: San Francisco\, California\, USA\n官网: https://2027.naacl.or
- g/
+ viewed papers only\n备注: ACL 北美分会双 B · 语音-语言/口语
+ 处理，经 ARR 滚动审稿\n会议日期: June 1-5\, 2027\n地点: San 
+ Francisco\, California\, USA\n官网: https://2027.naacl.org/
 LOCATION:San Francisco\, California\, USA
 URL:https://2027.naacl.org/
 BEGIN:VALARM
@@ -35,7 +59,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-cg-icme-2027-ddl@ccf-thcpl-deadlines
-DTSTAMP:20261203T115516Z
+DTSTAMP:20261203T123102Z
 DTSTART:20261231T105959Z
 DTEND:20261231T115959Z
 SUMMARY:[B] ICME 2027 截稿
@@ -58,7 +82,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-ai-acl-2027-ddl@ccf-thcpl-deadlines
-DTSTAMP:20261203T115516Z
+DTSTAMP:20261203T123102Z
 DTSTART:20270105T105959Z
 DTEND:20270105T115959Z
 SUMMARY:[A] ACL 2027 截稿
@@ -82,15 +106,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-ai-ijcai-2027-ddl@ccf-thcpl-deadlines
-DTSTAMP:20261203T115516Z
+DTSTAMP:20261203T123102Z
 DTSTART:20270112T105959Z
 DTEND:20270112T115959Z
 SUMMARY:[B] IJCAI 2027 截稿
 DESCRIPTION:International Joint Conference on Artificial Intelligence\n综
  合评级: B (CCF第七版: B / 清华2019: B)\n轮次说明: Separate sat
  ellite event: August 15-17\, 2027\, Hengqin\, China\n备注: 注意：CCF 
- 第七版已由 A 降为 B 类（与清华 2019 一致）\n会议日期: A
- ugust 7-13\, 2027\n地点: Kyoto\, Japan\n官网: https://2027.ijcai.org/
+ 第七版已由 A 降为 B 类（与清华 2019 一致）· 含语音/多
+ 模态 AI\n会议日期: August 7-13\, 2027\n地点: Kyoto\, Japan\n官网
+ : https://2027.ijcai.org/
 LOCATION:Kyoto\, Japan
 URL:https://2027.ijcai.org/
 BEGIN:VALARM
@@ -106,15 +131,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-ai-ijcai-2027-abs@ccf-thcpl-deadlines
-DTSTAMP:20261203T115516Z
+DTSTAMP:20261203T123102Z
 DTSTART:20270105T105959Z
 DTEND:20270105T115959Z
 SUMMARY:[B] IJCAI 2027 摘要截止 (Abstract)
 DESCRIPTION:International Joint Conference on Artificial Intelligence\n综
  合评级: B (CCF第七版: B / 清华2019: B)\n轮次说明: Separate sat
  ellite event: August 15-17\, 2027\, Hengqin\, China\n备注: 注意：CCF 
- 第七版已由 A 降为 B 类（与清华 2019 一致）\n会议日期: A
- ugust 7-13\, 2027\n地点: Kyoto\, Japan\n官网: https://2027.ijcai.org/
+ 第七版已由 A 降为 B 类（与清华 2019 一致）· 含语音/多
+ 模态 AI\n会议日期: August 7-13\, 2027\n地点: Kyoto\, Japan\n官网
+ : https://2027.ijcai.org/
 URL:https://2027.ijcai.org/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -123,16 +149,39 @@ TRIGGER:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:conf-nw-nossdav-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T123102Z
+DTSTART:20270112T105959Z
+DTEND:20270112T115959Z
+SUMMARY:[B] NOSSDAV 2027 截稿
+DESCRIPTION:International Workshop on Network and Operating System Support 
+ for Digital Audio and Video\n综合评级: B (CCF第七版: B / 清华2019
+ : B)\n会议日期: TBD\n地点: Ghent\, Belgium\n官网: https://nossdav.
+ org/
+LOCATION:Ghent\, Belgium
+URL:https://nossdav.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NOSSDAV 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NOSSDAV 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:conf-db-sigir-2027-ddl@ccf-thcpl-deadlines
-DTSTAMP:20261203T115516Z
+DTSTAMP:20261203T123102Z
 DTSTART:20270122T105959Z
 DTEND:20270122T115959Z
 SUMMARY:[A] SIGIR 2027 截稿
 DESCRIPTION:International Conference on Research on Development in Informat
  ion Retrieval\n综合评级: A (CCF第七版: A / 清华2019: A)\n备注: 
- 信息检索双 A · 音频/多模态检索与推荐友好\n会议日期: 
- July 20-22\, 2027\n地点: San Jose\, California\, USA\n官网: https://si
- gir2027.org/
+ 信息检索双 A · 音频/音乐/多模态检索与推荐友好\n会议
+ 日期: July 20-22\, 2027\n地点: San Jose\, California\, USA\n官网: ht
+ tps://sigir2027.org/
 LOCATION:San Jose\, California\, USA
 URL:https://sigir2027.org/
 BEGIN:VALARM
@@ -148,15 +197,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-db-sigir-2027-abs@ccf-thcpl-deadlines
-DTSTAMP:20261203T115516Z
+DTSTAMP:20261203T123102Z
 DTSTART:20270115T105959Z
 DTEND:20270115T115959Z
 SUMMARY:[A] SIGIR 2027 摘要截止 (Abstract)
 DESCRIPTION:International Conference on Research on Development in Informat
  ion Retrieval\n综合评级: A (CCF第七版: A / 清华2019: A)\n备注: 
- 信息检索双 A · 音频/多模态检索与推荐友好\n会议日期: 
- July 20-22\, 2027\n地点: San Jose\, California\, USA\n官网: https://si
- gir2027.org/
+ 信息检索双 A · 音频/音乐/多模态检索与推荐友好\n会议
+ 日期: July 20-22\, 2027\n地点: San Jose\, California\, USA\n官网: ht
+ tps://sigir2027.org/
 URL:https://sigir2027.org/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -166,7 +215,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-ai-icml-2027-ddl@ccf-thcpl-deadlines
-DTSTAMP:20261203T115516Z
+DTSTAMP:20261203T123102Z
 DTSTART:20270123T105959Z
 DTEND:20270123T115959Z
 SUMMARY:[A] ICML 2027 截稿
@@ -190,7 +239,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-ai-icml-2027-abs@ccf-thcpl-deadlines
-DTSTAMP:20261203T115516Z
+DTSTAMP:20261203T123102Z
 DTSTART:20270115T105959Z
 DTEND:20270115T115959Z
 SUMMARY:[A] ICML 2027 摘要截止 (Abstract)
@@ -207,8 +256,50 @@ TRIGGER:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:conf-cg-acmsiggraph-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T123102Z
+DTSTART:20270128T210000Z
+DTEND:20270128T220000Z
+SUMMARY:[A] ACM SIGGRAPH 2027 截稿
+DESCRIPTION:ACM SIGGRAPH Annual Conference\n综合评级: A (CCF第七版: 
+ A / 清华2019: A)\n轮次说明: Submissions form & conflicts / paper dea
+ dline (upload deadline Jan 29)\n备注: 图形学双 A 顶会 · 含空间
+ 音频/声场渲染与音视频生成方向\n会议日期: August 8 - 12\,
+  2027\n地点: Anaheim\, California\n官网: https://s2027.siggraph.org/
+LOCATION:Anaheim\, California
+URL:https://s2027.siggraph.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACM SIGGRAPH 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACM SIGGRAPH 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:conf-cg-acmsiggraph-2027-abs@ccf-thcpl-deadlines
+DTSTAMP:20261203T123102Z
+DTSTART:20270121T210000Z
+DTEND:20270121T220000Z
+SUMMARY:[A] ACM SIGGRAPH 2027 摘要截止 (Abstract)
+DESCRIPTION:ACM SIGGRAPH Annual Conference\n综合评级: A (CCF第七版: 
+ A / 清华2019: A)\n轮次说明: Submissions form & conflicts / paper dea
+ dline (upload deadline Jan 29)\n备注: 图形学双 A 顶会 · 含空间
+ 音频/声场渲染与音视频生成方向\n会议日期: August 8 - 12\,
+  2027\n地点: Anaheim\, California\n官网: https://s2027.siggraph.org/
+URL:https://s2027.siggraph.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACM SIGGRAPH 摘要截稿前 2 天提醒
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:conf-cg-icmr-2027-ddl@ccf-thcpl-deadlines
-DTSTAMP:20261203T115516Z
+DTSTAMP:20261203T123102Z
 DTSTART:20270201T105959Z
 DTEND:20270201T115959Z
 SUMMARY:[B] ICMR 2027 截稿
@@ -231,7 +322,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-cg-eusipco-2027-ddl@ccf-thcpl-deadlines
-DTSTAMP:20261203T115516Z
+DTSTAMP:20261203T123102Z
 DTSTART:20270207T105959Z
 DTEND:20270207T115959Z
 SUMMARY:[专会] EUSIPCO 2027 截稿
@@ -254,7 +345,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:conf-cg-interspeech-2027-ddl@ccf-thcpl-deadlines
-DTSTAMP:20261203T115516Z
+DTSTAMP:20261203T123102Z
 DTSTART:20270210T105959Z
 DTEND:20270210T115959Z
 SUMMARY:[B] InterSpeech 2027 截稿
@@ -278,8 +369,31 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:conf-ai-ecai-2027-ddl@ccf-thcpl-deadlines
+DTSTAMP:20261203T123102Z
+DTSTART:20270415T105959Z
+DTEND:20270415T115959Z
+SUMMARY:[B] ECAI 2027 截稿
+DESCRIPTION:European Conference on Artificial Intelligence\n综合评级: B
+  (CCF第七版: B / 清华2019: N)\n备注: 欧洲人工智能大会 CCF B
+  · 通用 AI / 语音与多模态方向可投\n会议日期: October 4-7\
+ , 2027\n地点: Athens\, Greece\n官网: https://ecai2027.org/
+LOCATION:Athens\, Greece
+URL:https://ecai2027.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ECAI 距离截稿还有 7 天
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ECAI 明天截稿！
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:waspaa-2027-ddl@ccf-thcpl-deadlines
-DTSTAMP:20261203T115516Z
+DTSTAMP:20261203T123102Z
 DTSTART:20270422T105959Z
 DTEND:20270422T115959Z
 SUMMARY:[专会] WASPAA 2027 截稿

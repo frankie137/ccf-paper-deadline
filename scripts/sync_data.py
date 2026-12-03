@@ -215,6 +215,8 @@ def infer_topics(title: str, full: str, sub: str) -> List[str]:
         topics.append("audio")
     if re.search(r"\b(multimodal|multimedia|cross-modal|vision-language|audiovisual)\b", text):
         topics.append("multimodal")
+        if "audio" not in topics:
+            topics.append("audio")
     if re.search(r"\b(natural language|computational linguistics|language model|nlp|text|dialogue|speech)\b", text):
         topics.append("nlp")
     if re.search(r"\b(computer vision|vision|visual|image processing|3d vision|pattern recognition|biometrics)\b", text):

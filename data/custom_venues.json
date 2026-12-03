@@ -108,18 +108,18 @@
       "note": "清华 2019 认定为 A 类（CCF B）· 经 ARR 审稿，语音大模型友好"
     },
     "NAACL": {
-      "topics": ["nlp", "multimodal"],
+      "topics": ["audio", "nlp", "multimodal"],
       "ccf": "B",
       "thcpl": "B",
       "is_arr": true,
-      "note": "ACL 北美分会双 B · 经 ARR 滚动审稿（注意区分 Submission 与 Commit DDL）"
+      "note": "ACL 北美分会双 B · 语音-语言/口语处理，经 ARR 滚动审稿"
     },
     "COLING": {
-      "topics": ["nlp"],
+      "topics": ["audio", "nlp", "multimodal"],
       "ccf": "B",
       "thcpl": "B",
       "is_arr": true,
-      "note": "计算语言学双 B · 经 ARR 滚动审稿"
+      "note": "计算语言学双 B · 口语与多模态语言处理，经 ARR 滚动审稿"
     },
     "EACL": {
       "topics": ["nlp"],
@@ -129,46 +129,46 @@
       "note": "ACL 欧洲分会 · 经 ARR 审稿（CCF/清华未收录）"
     },
     "COLM": {
-      "topics": ["nlp", "ml"],
+      "topics": ["nlp", "ml", "multimodal"],
       "ccf": "N",
       "thcpl": "N",
-      "note": "大模型新兴强会（CCF/清华暂未收录）"
+      "note": "大模型新兴强会（含多模态/音频 LLM · CCF/清华暂未收录）"
     },
     "CVPR": {
-      "topics": ["cv", "multimodal"],
+      "topics": ["audio", "cv", "multimodal"],
       "ccf": "A",
       "thcpl": "A",
       "note": "视觉双 A 顶会 · 音视频联合 / Talking Head / 声源定位方向可投"
     },
     "ICCV": {
-      "topics": ["cv", "multimodal"],
+      "topics": ["audio", "cv", "multimodal"],
       "ccf": "A",
       "thcpl": "A",
       "note": "视觉双 A 顶会（奇数年办）· 音视频多模态友好"
     },
     "ECCV": {
-      "topics": ["cv", "multimodal"],
+      "topics": ["audio", "cv", "multimodal"],
       "ccf": "B",
       "thcpl": "A",
       "note": "清华 2019 认定为 A 类（CCF B，偶数年办）· 音视频多模态友好"
     },
     "IJCAI": {
-      "topics": ["ai", "ml", "multimodal"],
+      "topics": ["audio", "ai", "ml", "multimodal"],
       "ccf": "B",
       "thcpl": "B",
-      "note": "注意：CCF 第七版已由 A 降为 B 类（与清华 2019 一致）"
+      "note": "注意：CCF 第七版已由 A 降为 B 类（与清华 2019 一致）· 含语音/多模态 AI"
     },
     "AISTATS": {
-      "topics": ["ml"],
+      "topics": ["audio", "ml"],
       "ccf": "C",
       "thcpl": "B",
-      "note": "清华 2019 认定为 B 类（CCF C）· 统计机器学习"
+      "note": "清华 2019 认定为 B 类（CCF C）· 统计机器学习 / 概率音频建模"
     },
     "UAI": {
-      "topics": ["ml", "ai"],
+      "topics": ["audio", "ml", "ai"],
       "ccf": "B",
       "thcpl": "B",
-      "note": "概率图模型与不确定性机器学习双 B"
+      "note": "双 B · 生成模型与不确定性建模（音频生成/建模可投）"
     },
     "COLT": {
       "topics": ["ml", "theory"],
@@ -177,10 +177,10 @@
       "note": "清华 2019 认定为 A 类（CCF B）· 学习理论顶会"
     },
     "ECAI": {
-      "topics": ["ai", "ml"],
+      "topics": ["audio", "ai", "ml"],
       "ccf": "B",
       "thcpl": "N",
-      "note": "欧洲人工智能大会 CCF B"
+      "note": "欧洲人工智能大会 CCF B · 通用 AI / 语音与多模态方向可投"
     },
     "ICRA": {
       "topics": ["ai", "cv"],
@@ -201,16 +201,16 @@
       "note": "清华 2019 认定为 A 类（CCF 未收录）· 机器人顶会"
     },
     "SIGIR": {
-      "topics": ["dm", "nlp", "multimodal"],
+      "topics": ["audio", "dm", "nlp", "multimodal"],
       "ccf": "A",
       "thcpl": "A",
-      "note": "信息检索双 A · 音频/多模态检索与推荐友好"
+      "note": "信息检索双 A · 音频/音乐/多模态检索与推荐友好"
     },
     "WWW": {
-      "topics": ["dm", "multimodal", "theory"],
+      "topics": ["audio", "dm", "multimodal", "theory"],
       "ccf": "A",
       "thcpl": "A",
-      "note": "Web 与多模态推荐/内容理解双 A"
+      "note": "Web 双 A 顶会 · 音频/多模态内容理解与推荐可投"
     },
     "KDD": {
       "topics": ["dm", "ml"],
@@ -219,10 +219,10 @@
       "note": "数据挖掘双 A 顶会"
     },
     "ACM SIGGRAPH": {
-      "topics": ["cv", "multimedia"],
+      "topics": ["audio", "cv", "multimedia", "multimodal"],
       "ccf": "A",
       "thcpl": "A",
-      "note": "图形学双 A 顶会 · 含空间音频/声场渲染方向"
+      "note": "图形学双 A 顶会 · 含空间音频/声场渲染与音视频生成方向"
     },
     "WACV": { "topics": ["cv", "multimodal"] },
     "ACCV": { "topics": ["cv"] },
@@ -236,12 +236,12 @@
     "ACML": { "topics": ["ml"] },
     "ALT": { "topics": ["ml", "theory"] },
     "IJCNN": { "topics": ["ml", "ai"] },
-    "MMM": { "topics": ["multimedia", "multimodal"] },
-    "MMAsia": { "topics": ["multimedia", "multimodal"] },
-    "NOSSDAV": { "topics": ["multimedia", "systems"] },
+    "MMM": { "topics": ["audio", "multimedia", "multimodal"], "note": "多媒体建模 CCF C · 含音频/多模态分析" },
+    "MMAsia": { "topics": ["audio", "multimedia", "multimodal"], "note": "ACM 多媒体亚洲分会 CCF C · 音频/多模态友好" },
+    "NOSSDAV": { "topics": ["audio", "multimedia", "systems"] },
     "IH&MMSec": { "topics": ["security", "multimedia", "audio"] },
-    "CHI": { "topics": ["hci", "multimodal"] },
-    "UbiComp": { "topics": ["hci", "audio"] }
+    "CHI": { "topics": ["audio", "hci", "multimodal"], "note": "人机交互双 A · 语音交互/听觉界面可投" },
+    "UbiComp": { "topics": ["audio", "hci", "multimodal"], "note": "普适计算双 A · 声学感知/移动音频交互可投" }
   },
   "extra_conferences": [
     {
@@ -433,22 +433,22 @@
       "note": "ACM 多媒体计算双 B 期刊"
     },
     "TPAMI": {
-      "topics": ["cv", "ml", "multimodal", "ai"],
+      "topics": ["audio", "cv", "ml", "multimodal", "ai"],
       "ccf": "A",
       "thcpl": "A",
-      "note": "模式分析与机器智能双 A 顶刊"
+      "note": "模式分析与机器智能双 A 顶刊 · 多模态/音视频理解与生成可投"
     },
     "IJCV": {
-      "topics": ["cv", "multimodal"],
+      "topics": ["audio", "cv", "multimodal"],
       "ccf": "A",
       "thcpl": "A",
-      "note": "计算机视觉双 A 顶刊"
+      "note": "计算机视觉双 A 顶刊 · 音视频联合与多模态方向可投"
     },
     "JMLR": {
-      "topics": ["ml", "ai"],
+      "topics": ["audio", "ml", "ai"],
       "ccf": "A",
       "thcpl": "A",
-      "note": "机器学习双 A 顶刊"
+      "note": "机器学习双 A 顶刊 · 音频表征/生成建模方法可投"
     },
     "AI": {
       "topics": ["ai", "ml"],
@@ -457,10 +457,10 @@
       "note": "Artificial Intelligence 双 A 顶刊"
     },
     "TIP": {
-      "topics": ["cv", "multimedia", "multimodal"],
+      "topics": ["audio", "cv", "multimedia", "multimodal"],
       "ccf": "A",
       "thcpl": "A",
-      "note": "图像处理双 A 顶刊"
+      "note": "图像处理双 A 顶刊 · 音视频多模态信号处理可投"
     },
     "TOG": {
       "topics": ["multimedia", "cv"],
@@ -475,28 +475,40 @@
       "note": "可视化与计算机图形学双 A 顶刊"
     },
     "TACL": {
-      "topics": ["nlp", "audio"],
+      "topics": ["audio", "nlp", "multimodal"],
       "ccf": "B",
       "thcpl": "B",
       "note": "ACL 旗下旗舰期刊双 B（可经审稿直通 ACL/EMNLP 宣讲）"
     },
     "CL": {
-      "topics": ["nlp"],
+      "topics": ["audio", "nlp"],
       "ccf": "B",
       "thcpl": "B",
       "note": "Computational Linguistics 双 B"
     },
     "TNNLS": {
-      "topics": ["ml", "ai", "audio"],
+      "topics": ["audio", "ml", "ai", "multimodal"],
       "ccf": "B",
       "thcpl": "B",
-      "note": "神经网络与学习系统双 B，收音频深度学习论文"
+      "note": "神经网络与学习系统双 B，收音频/多模态深度学习论文"
     },
     "TCSVT": {
-      "topics": ["cv", "multimedia", "multimodal"],
+      "topics": ["audio", "cv", "multimedia", "multimodal"],
       "ccf": "B",
       "thcpl": "B",
-      "note": "视频与多媒体电路系统双 B"
+      "note": "视频与多媒体电路系统双 B · 音视频联合处理友好"
+    },
+    "MS": {
+      "topics": ["audio", "multimedia", "multimodal"],
+      "ccf": "C",
+      "thcpl": "N",
+      "note": "Multimedia Systems · CCF C 多媒体与音频系统期刊"
+    },
+    "MTA": {
+      "topics": ["audio", "multimedia", "multimodal"],
+      "ccf": "C",
+      "thcpl": "N",
+      "note": "Multimedia Tools and Applications · CCF C 多媒体/音频应用期刊"
     },
     "TAC": {
       "topics": ["audio", "multimodal", "ai", "hci"],
